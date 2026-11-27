@@ -1,0 +1,284 @@
+
+--- PDF page 628 ---
+
+ 79- Lower Extremity Spine And Neuro Exam
+                             Updated: Feb 22 2024
+
+
+Images
+
+
+
+
+  Overview
+    Note: The table below is a simplification as muscles are often innervated by
+    multiple nerve root
+      for example, ankle dorsiflexion usually has a contribution from both L4
+      and L5
+
+--- PDF page 629 ---
+
+Lower Extremity Spine and Neuro Exam
+
+Nerve
+            Primary Motion       Primary muscles              Sensory                         Reflex
+root
+
+                                                              Iliac crest and groin
+
+
+
+L1                                                                                            Cremasteric
+                                                                                              reflex (L1 and L2)
+
+
+
+
+                                                              Anterior and inner thigh
+
+                                 Iliopsoas (lumbar
+                                 plexus, femoral n.)
+L2          Hip flexion and
+            adduction
+                                                                                              Cremasteric
+                                                                                              reflex (L1 and L2)
+                                 Hip adductors
+                                 (obturator n.)
+
+
+
+                                                              Anterior thigh, medial thigh
+                                                              and medial knee
+
+
+
+L3          Knee extension (
+            also L4 )
+                                 Quadriceps (femoral
+                                 n.)
+                                                                                              -
+
+
+
+
+                                                              Lateral thigh, anterior knee,
+                                                              and medial leg
+
+
+            Ankle dorsiflexion   Tibialis anterior (deep
+L4          ( also L5)           peroneal n.)
+                                                                                              Patellar
+
+
+
+
+                                 Tibialis posterior (tibial
+                                 n.)                          Lateral leg & dorsal foot
+
+            Foot inversion       EHL (DPN), EDL (DPN)
+
+            Toe dorsiflexion     Hamstrings (tibial) &
+L5                               gluteus max (inf.                                            -
+            Hip Extension        gluteal n.)
+            Hip abduction        Gluteus medius (sup.
+                                 gluteal n.)
+
+--- PDF page 630 ---
+
+                                                                         Posterior leg
+
+
+                     Foot plantar         Gastroc-soleus (tibial
+     S1              flexion              n.)                                                                Achilles
+                     Foot eversion        Peroneals (SPN)
+
+
+
+
+                                                                         Plantar foot
+
+
+
+                                          FHL (tibial n.), FDL
+     S2              Toe plantarflexion
+                                          (tibial)
+                                                                                                             -
+
+
+
+
+                                                                         Perianal
+
+
+     S3 &            Bowel & bladder
+                                          Bladder                                                            -
+     S4              function
+
+
+
+
+History & Symptoms
+     Characteristic symptoms
+
+     Systemic symptoms (weight loss)      Tumor, infection
+
+     Evaluation of localized axial pain   Tumor, infection
+
+     Mechanical pain                      Instability, discogenic pain
+
+     Radicular pain                       HNP
+
+     N ight pain                          Tumor
+
+     Referred pain                        Peptic ulcer disease, cholecystiits, nephrolithiasis, PID, pancreatitis
+
+     Concomitant pain                     Hip & shoulder
+
+     Psychogenic                          Secondary gain
+
+  Inspection
+     skin
+        looking for prior scars, cafe au lait spots, hairy patches in the lower
+        lubmar spine
+
+Motor Exam
+
+--- PDF page 631 ---
+
+     Muscle Grading System (ASIA)
+
+     0      Total paralysis
+
+     1      Palpable or visible contraction
+
+     2      Active movement, full range of motion, gravity eliminated
+
+     3      Active movement, full range of motion, against gravity
+
+     4      Active movement, full range of motion, against gravity and provides some resistance
+
+     5      Active movement, full range of motion, against gravity and provides normal resistance
+
+            Patient unable to reliably exert effort or muscle unavailable for testing due to factors such as
+     NT
+            immobilization, pain on effort, or contracture.
+
+
+
+Sensory Exam
+     Sensory Grading System (ASIA)
+
+     0          Absent
+
+     1          Impaired
+
+     2          Normal
+
+     NT         Not Testable
+
+
+
+Specific Tests
+  Special tests
+    straight leg raise
+
+
+
+
+        compression of lower lumbar nerve roots (L4-S1)
+        important to distinguish from hamstring tightness
+        considered positive if symptoms produced with leg raised to 40°
+     crossed straight leg raise
+        performing straight leg raise in uninvolved leg produces symptoms in
+        involved leg
+     Babinski's test
+
+--- PDF page 632 ---
+
+     positive findings suggests upper motor neuron lesion
+   ankle clonus test
+
+
+
+
+      associated with upper motor neuron lesion
+   bulbocavernous reflex
+
+
+
+
+    tests for the presence of spinal shock
+    positive reflex with anal sphincter contraction with squeezing of glans
+    penis or clitorus
+       can alternatively tug on foley catheter to stimulate reflex
+Lumbosacral plexus illustration
+
+--- PDF page 633 ---
+
+  Sensory illustration
+
+
+
+
+Clinical Findings
+
+--- PDF page 634 ---
+
+     Clinical Findings
+     Symptoms                         Neurologic etiology                    Causes
+
+
+                                                                             Psoas abscess
+     Paresthesias alone               Irritation of saphenous division
+     medial aspect of knee            of femoral nerve                       Saphenous n.
+                                                                             compression (surfing)
+
+
+     A Trendelenburg gait             Injury to L5 nerve root                Paracentral L4/5 HNP
+
+     Numbness along lateral           Meralgia paresthetica (lateral         Compression of LFCN
+     thigh                            femoral cutaneous nerve palsy)         (patient positioning)
+
+                                                                             Lateral knee
+                                      Common peroneal nerve palsy            compression
+     Foot drop
+                                      or sciatic nerve compression
+                                                                             Hip dislocation
+
+                                                                             Hyperflexed Pavlik
+                                                                             harness
+     Quadriceps weakness              Femoral nerve palsy
+                                                                             L3 and L4 nerve root
+                                                                             compression
+
+
+
+Waddel Signs
+  Waddell identified 5 exam findings that correlated with non-organic low back
+  pain. The tests include
+     Waddell Signs
+
+     Finding                Description
+
+                            a. Superficial - pain with light touch to skin
+     1. Tenderness
+                            b. Deep - nonanatomic widespread deep pain
+
+                            a. Pain with light axial compression on skull
+     2. Simulation
+                            b. Pain with light twisting of pelvis
+
+     3. Distraction         No pain with distracted SLR
+
+                            a. Nonanatomic or inconsistent motor findings during entire exam
+     4. Regional
+                            b. Nonanatomic or inconsistent sensory findings during entire exam
+
+     5. Overreaction        Overreaction noted at any time during exam
+
+
+
+
+                                                    Created by:
+
+                                                     Zaky Ortho

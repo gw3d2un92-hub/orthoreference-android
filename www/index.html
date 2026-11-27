@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>OrthoReference</title>
+<link rel="manifest" href="./manifest.json">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fa;
+  color: #172b40;
+}
+
+header {
+  background: #102b46;
+  color: white;
+  padding: 20px 18px;
+}
+
+header h1 { margin: 0; font-size: 25px; }
+header p { color: #bdd2e5; margin-bottom: 0; }
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 18px;
+  min-height: 75vh;
+}
+
+.search {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ccd6e1;
+  border-radius: 12px;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+h2 { font-size: 19px; }
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.category {
+  background: white;
+  border: 1px solid #e0e7ef;
+  border-radius: 12px;
+  padding: 17px 12px;
+  cursor: pointer;
+  text-align: left;
+  color: #172b40;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.category span {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.category small {
+  display: block;
+  color: #718096;
+  font-weight: normal;
+  margin-top: 5px;
+}
+
+.topic {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px 0;
+  cursor: pointer;
+  border: 1px solid #e0e7ef;
+}
+
+.topic h3 { margin: 0 0 7px; font-size: 16px; }
+.topic p { margin: 0; color: #68798b; font-size: 13px; }
+
+button { cursor: pointer; }
+
+.back {
+  background: #e2ebf4;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+.bookmark {
+  background: #e4f0fa;
+  color: #12558b;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  margin: 10px 0 18px;
+}
+
+.content {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  line-height: 1.7;
+}
+
+.article-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+nav {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 14px 5px;
+  border-top: 1px solid #ddd;
+}
+
+nav button {
+  border: 0;
+  background: transparent;
+  color: #31516e;
+  font-size: 14px;
+}
+
+.hidden { display: none !important; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #718096;
+  font-size: 12px;
+}
+
+.status {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 12px 0;
+  color: #526579;
+}
+
+@media (min-width: 650px) {
+  .categories { grid-template-columns: repeat(3, 1fr); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🦴 OrthoReference</h1>
+  <p>Your Orthopaedic Clinical Reference</p>
+</header>
+
+<main>
+
+<section id="home">
+  <input
+    class="search"
+    id="search"
+    placeholder="🔍 Search all orthopaedic topics..."
+    autocomplete="off"
+  >
+
+  <div id="categories">
+    <h2>Explore Orthopaedics</h2>
+    <div class="categories" id="categoryGrid"></div>
+  </div>
+
+  <h2 id="resultTitle">All Topics</h2>
+  <div id="results" class="status">Loading your orthopaedic library...</div>
+</section>
+
+<section id="reader" class="hidden">
+  <button class="back" onclick="goHome()">← Back</button>
+  <div class="content" id="article"></div>
+</section>
+
+<section id="saved" class="hidden">
+  <h2>⭐ Bookmarks</h2>
+  <div id="savedTopics"></div>
+  <button class="back" onclick="goHome()">← Home</button>
+</section>
+
+</main>
+
+<nav>
+  <button onclick="goHome()">🏠 Home</button>
+  <button onclick="showBookmarks()">⭐ Saved</button>
+</nav>
+
+<footer>
+  OrthoReference | Personal learning reference
+  <br>Educational content – verify clinical decisions independently.
+</footer>
+
+<script>
+const categoryInfo = {
+  "Trauma": ["🦴", "Trauma"],
+  "Knee_and_Sports": ["🏃", "Knee & Sports"],
+  "Spine": ["🩻", "Spine"],
+  "Pediatrics": ["👶", "Pediatrics"],
+  "Anatomy": ["🦵", "Anatomy"],
+  "Approaches": ["🔧", "Surgical Approaches"],
+  "Basic_Science": ["🔬", "Basic Science"],
+  "Foot_and_Ankle": ["🦶", "Foot & Ankle"],
+  "Hand": ["✋", "Hand"],
+  "Pathology": ["🧬", "Pathology"],
+  "Reconstruction": ["🦿", "Reconstruction"],
+  "Shoulder_and_Elbow": ["💪", "Shoulder & Elbow"]
+};
+
+const categoryOrder = [
+  "Trauma",
+  "Knee_and_Sports",
+  "Spine",
+  "Pediatrics",
+  "Anatomy",
+  "Approaches",
+  "Basic_Science",
+  "Foot_and_Ankle",
+  "Hand",
+  "Pathology",
+  "Reconstruction",
+  "Shoulder_and_Elbow"
+];
+
+let topics = [];
+let bookmarks = [];
+
+try {
+  bookmarks = JSON.parse(localStorage.getItem("orthoBookmarks") || "[]");
+  if (!Array.isArray(bookmarks)) bookmarks = [];
+} catch (error) {
+  bookmarks = [];
+}
+
+const $ = id => document.getElementById(id);
+
+async function loadLibrary() {
+  try {
+    const response = await fetch("./data/topics.json");
+
+    if (!response.ok) {
+      throw new Error("Could not load topic index: " + response.status);
+    }
+
+    topics = await response.json();
+
+    if (!Array.isArray(topics) || topics.length === 0) {
+      throw new Error("The topic index is empty.");
+    }
+
+    renderCategories();
+    render(topics);
+    $("resultTitle").textContent = "All Topics (" + topics.length + ")";
+  } catch (error) {
+    $("results").textContent =
+      "Unable to load the library. Please check that data/topics.json exists and open the app through a local web server. Details: " + error.message;
+  }
+}
+
+function renderCategories() {
+  const grid = $("categoryGrid");
+  grid.innerHTML = "";
+
+  categoryOrder.forEach(category => {
+    const count = topics.filter(t => t.category === category).length;
+    if (!count) return;
+
+    const info = categoryInfo[category];
+    const button = document.createElement("button");
+    button.className = "category";
+
+    const icon = document.createElement("span");
+    icon.textContent = info[0];
+
+    const name = document.createTextNode(info[1]);
+
+    const small = document.createElement("small");
+    small.textContent = count + " topics";
+
+    button.append(icon, name, small);
+    button.onclick = () => showCategory(category);
+    grid.appendChild(button);
+  });
+}
+
+function render(list) {
+  const results = $("results");
+  results.innerHTML = "";
+
+  if (!list.length) {
+    results.textContent = "No topics found.";
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+
+  list.forEach(topic => {
+    const div = document.createElement("div");
+    div.className = "topic";
+
+    const title = document.createElement("h3");
+    title.textContent = topic.title;
+
+    const description = document.createElement("p");
+    const categoryName = categoryInfo[topic.category]?.[1] || topic.category;
+    description.textContent =
+      categoryName + " • PDF page " + (topic.page ?? "Unknown");
+
+    div.append(title, description);
+    div.onclick = () => openTopic(topic.id);
+
+    fragment.appendChild(div);
+  });
+
+  results.appendChild(fragment);
+}
+
+function openTopic(id) {
+  const topic = topics.find(t => t.id === id);
+  if (!topic) return;
+
+  $("home").classList.add("hidden");
+  $("saved").classList.add("hidden");
+  $("reader").classList.remove("hidden");
+
+  const article = $("article");
+  article.innerHTML = "";
+
+  const heading = document.createElement("h2");
+  heading.textContent = topic.title;
+
+  const metadata = document.createElement("p");
+  const categoryName = categoryInfo[topic.category]?.[1] || topic.category;
+  metadata.textContent =
+    categoryName +
+    " • Original PDF page " + (topic.page ?? "Unknown") +
+    (topic.updated ? " • Updated: " + topic.updated : "");
+
+  const button = document.createElement("button");
+  button.className = "bookmark";
+  updateBookmarkButton(button, id);
+
+  button.onclick = () => {
+    if (bookmarks.includes(id)) {
+      bookmarks = bookmarks.filter(item => item !== id);
+    } else {
+      bookmarks.push(id);
+    }
+
+    try {
+      localStorage.setItem("orthoBookmarks", JSON.stringify(bookmarks));
+    } catch (error) {
+      alert("Could not save bookmark on this device.");
+    }
+
+    updateBookmarkButton(button, id);
+  };
+
+  const text = document.createElement("div");
+  text.className = "article-text";
+  text.textContent = topic.content || "No article text available.";
+
+  article.append(heading, metadata, button, document.createElement("hr"), text);
+  window.scrollTo(0, 0);
+}
+
+function updateBookmarkButton(button, id) {
+  button.textContent = bookmarks.includes(id)
+    ? "★ Bookmarked"
+    : "☆ Add Bookmark";
+}
+
+function searchTopics() {
+  const query = $("search").value.trim().toLowerCase();
+
+  $("categories").classList.toggle("hidden", query.length > 0);
+  $("resultTitle").textContent = query ? "Search Results" : "All Topics";
+
+  if (!query) {
+    render(topics);
+    return;
+  }
+
+  const words = query.split(/\s+/);
+
+  const matches = topics.filter(topic => {
+    const searchable = (
+      topic.title + " " +
+      topic.category + " " +
+      topic.content
+    ).toLowerCase();
+
+    return words.every(word => searchable.includes(word));
+  });
+
+  $("resultTitle").textContent = "Search Results (" + matches.length + ")";
+  render(matches);
+}
+
+function showCategory(category) {
+  $("search").value = "";
+  $("categories").classList.add("hidden");
+
+  const name = categoryInfo[category]?.[1] || category;
+  const list = topics.filter(t => t.category === category);
+
+  $("resultTitle").textContent = name + " (" + list.length + ")";
+  render(list);
+  window.scrollTo(0, 0);
+}
+
+function showBookmarks() {
+  $("home").classList.add("hidden");
+  $("reader").classList.add("hidden");
+  $("saved").classList.remove("hidden");
+
+  const container = $("savedTopics");
+  container.innerHTML = "";
+
+  const list = topics.filter(t => bookmarks.includes(t.id));
+
+  if (!list.length) {
+    container.textContent = "No bookmarks yet.";
+    return;
+  }
+
+  list.forEach(topic => {
+    const div = document.createElement("div");
+    div.className = "topic";
+
+    const title = document.createElement("h3");
+    title.textContent = topic.title;
+
+    const category = document.createElement("p");
+    category.textContent =
+      categoryInfo[topic.category]?.[1] || topic.category;
+
+    div.append(title, category);
+    div.onclick = () => openTopic(topic.id);
+    container.appendChild(div);
+  });
+}
+
+function goHome() {
+  $("reader").classList.add("hidden");
+  $("saved").classList.add("hidden");
+  $("home").classList.remove("hidden");
+  $("categories").classList.remove("hidden");
+  $("search").value = "";
+  $("resultTitle").textContent = "All Topics (" + topics.length + ")";
+  render(topics);
+  window.scrollTo(0, 0);
+}
+
+$("search").addEventListener("input", searchTopics);
+
+loadLibrary();
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("Offline mode enabled"))
+      .catch(error => console.error("Service worker error:", error));
+  });
+}
+</script>
+
+</body>
+</html>

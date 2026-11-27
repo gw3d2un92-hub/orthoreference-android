@@ -1,0 +1,304 @@
+
+--- PDF page 444 ---
+
+                                       63- Differential Groups
+                                                            Updated: Jul 3 2022
+
+
+Introduction
+     When answering questions with regard to orthopaedic pathology it is very useful to have an understanding of the different differential groups. This
+     topic is broken down into the following differentials by
+
+          Age
+
+          Location
+
+          Imaging
+
+          Tumor Grade
+
+          Histology
+
+          Treatment
+
+
+Differentials by Age
+
+
+
+             Age                   Benign                                                                   Malignant
+    Infants and childres Osteomyelitis                                                             Metastatic
+    (0 to 5 years)       Osteofibrous dysplasia                                                    rhabdomyosarcoma
+                                                                                                   Metastatic rneuroblastoma
+                                                                                                   Leukemia
+    Young patient                           NOF                                                    Osteosarcoma
+    (10-40 years)                           Osteoid osteoma                                        Ewing's
+                                            Giant cell tumor                                       Desmoplastic fibroma
+                                            ABC                                                    Leukemia
+                                            UBC                                                    Lymphoma
+                                            Osteochondroma & MHE
+                                            Chondroblastoma
+                                            Fibrous dysplasia
+                                            Osteomyelitis
+                                            Eosinophillic granuloma
+    Older patient                           Enchondroma                                            Metastatic bone disease
+    (40-80 years)                           Bone infarct                                           Myeloma
+                                            Bone island                                            Lyphoma
+                                            Paget's disease                                        Chondrosarcoma
+                                            Hyperparathyroidism                                    MFH
+                                                                                                   Secondary sarcoma
+                                                                                                   (Paget's, irradiation)
+
+Differential by Location
+
+--- PDF page 445 ---
+
+                                                                   Location in Bone
+    Multiple lesions in Young Patient                           EG
+                                                                Fibrous dysplasia
+                                                                Leukemia
+                                                                Lymphoma
+                                                                Hemangioendothelioma
+                                                                Enchondroma / Olliers / Marfucci's
+                                                                Osteochondroma / MHE
+                                                                NOF / Jaffe-Campanacci syndrome
+    Multiple lesions in Older Patient                           Paget's
+                                                                Metastatic bone disease
+                                                                Multiple myeloma
+                                                                Lymphoma
+                                                                Hyperparathyroidism
+                                                                Bone infarcts
+    Epiphyseal / Subchondral Lesions
+                                                                Chondroblastoma
+                                                                Giant cell tumor
+                                                                Clear cell chondrosarcoma
+    Surface Lesions                                             Osteochondroma / MHE
+                                                                Parosteal osteosarcoma
+                                                                Periosteal osteosarcoma
+                                                                Periosteal chondroma
+    Post Traumatic Surface Lesions                              Florid reactive periostitis
+                                                                BPOP
+                                                                Turret exostosis
+                                                                Subungal exostosis
+                                                                   Location in Body
+    Sacrum in young patients (10-40)                            Giant cell tumor
+                                                                ABC
+                                                                Ewing's
+                                                                Osteosarcoma
+    Sacrum in older patients (40-80)                            Chordoma
+                                                                Metastasis
+                                                                Myeloma
+                                                                Lymphoma
+                                                                Chondrosarcoma
+                                                                MFH
+    Tibial lesions                                              Adamantinoma
+                                                                Osteofibrous dysplasia
+                                                                Fibrous dysplasia
+                                                                Osteomyelitis
+    Hand and Foot Intramedullary destructive lesions            Enchondroma
+                                                                Giant cell tumor
+                                                                ABC
+                                                                Giant cell reparative granuloma
+                                                                Metastatic carcinoma (only in older patients)
+
+
+
+
+Imaging Differential
+
+                                                                     Radiographs
+    "Bubbly" lesion on xray
+                                                                NOF
+                                                                ABC
+                                                                UBC
+    Bone scan is cold                                           Multiple myeloma
+                                                                Melanoma
+
+    Well defined "punched out" lesion                           Eosinophillic granuloma
+                                                                Giant Cell Tumor Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â
+                                                                Â Â Multiple myeloma
+
+
+
+
+Differential by Grade
+
+                                                       BENIGN                        LOW GRADE                                 HIGH GRADE
+            ORIGIN
+                                                                      Bone tumors
+    Osteogenic                          Osteoid osteoma         Parosteal osteosarcoma                          •Â Periosteal osteosarcoma
+                                        Osteoblastoma                                                           •Â Intramedullary osteosarcoma
+    Chondrogenic                        Enchondroma             Chondrosarcoma                                  Dedifferentiated chondrosarcoma
+                                        Osteochondroma
+                                        Chondroblastoma
+                                        Chondromyoid fibroma
+
+--- PDF page 446 ---
+
+                                      •Â Giant cell tumor                      •Â Adamantinoma                       •Â Ewing's tumor
+    Unknown origin
+                                      •Â Histiocytoma
+    Fibrogenic                        •Â Nonossifying fibroma                  •Â Desmoplastic fibroma               •Â Fibrosarcoma
+    Hematopoietic                                                                                                    •Â Multiple myeloma
+                                                                                                                     •Â Lymphoma
+                                                                                                                     •Â Leukemia
+    Vascular                          •Â Hemangioma                                                                  •Â Hemangioendothelioma
+    Notochordal                                                                                                      •Â Chordoma
+    Lipogenic                         •Â Lipoma
+                                                                                   Soft tissue tumors
+    Synovial                                                                   x
+                                      • Giant cell tumor of tendon sheath                                            • Synovial sarcoma
+                                                                                                                     • Malignant giant cell tumor of tendon sheath
+    Fibrogenic & Fibrohistiocytic                                              x
+                                      • Fibroma                                                                      • Fibrosarcoma
+                                      • Fasciitis (nodular or proliferative)                                         • Myxofibrosarcoma
+                                      • Fibrous histiocytoma                                                         • Malignant fibrous histiocytoma
+    Lipogenic
+                                      • Lipoma                               • Myxoid liposarcoma                    • Pleomorphic liposarcoma
+    Muscle tissue                                                            x
+                                      • Leiomyoma                                                                    • Leiomyosarcoma
+                                      • Rhabdomyoma                                                                  • Rhabdomyosarcoma
+    Vascular                                                                 x
+                                      • Hemangioma                                                                   • Lymphangiosarcoma
+                                      • Lymphangioma                                                                 • Hemangiosarcoma
+                                      • Glomus tumor
+    Neurogenic                                                               x
+                                      • Neuroma (traumatic or Morton's)                                              • Malignant schwanoma
+                                      • Neurilemoma (benign schwannoma)                                              • PNET tumors
+                                      • Neurofibroma (neurofibromatosis)
+
+
+Differential by Histology
+
+
+
+                                                                                Histology
+    Bone marrow aspiration and biospy required for diagnosis and      •Â Lymphoma
+    staging                                                           •Â Ewings
+    Small round cell tumor                                            •Â Lymphoma
+                                                                      •Â Leukemia
+                                                                      •Â Ewing's sarcoma
+                                                                      •Â Metastatic carcinoma (small cell lung)
+                                                                      •Â Rhabdomyosarcoma
+                                                                      •Â Neuroblastoma
+    Epithelial Glands seen on histology                               •Â Synovial sarcoma (biphasic)
+                                                                      •Â Metastatic carcinoma
+                                                                      •Â Glomus tumor
+    Bimorphic histology                                               •Â Dedifferentiated chondrosarcoma
+                                                                      •Â Synovial sarcoma
+                                                                      •Â Osteosarcoma with chondroblastic features
+    Multi-nucleated Giant cells present                               •Â Giant cell tumor
+                                                                      •Â Chondroblastoma
+                                                                      •Â Aneurysmal bone cyst
+    Hemosiderin pigmentation                                          •Â NOF
+                                                                      •Â PVNS
+                                                                      •Â UBC
+                                                                                    Immunostains
+    Leukocyte common antigen                                          •Â Lymphoma
+    CD138                                                             •Â Myeloma
+    CD99                                                              •Â Ewing's
+    CD1A                                                              •Â EG
+    CD31 and 34                                                       •Â DFSP
+                                                                      •Â Angiosarcoma
+    CD20 and CD45 (B cell)                                            •Â Lymphoma
+    S100                                                              •Â EG
+                                                                      •Â Chordoma
+
+--- PDF page 447 ---
+
+                                    •Â Chondroblastoma
+
+
+
+                                    •Â Melanoma
+                                    •Â Clear cell sarcoma
+                                    •Â Nerve sheath tumors (Schwanoma)
+
+
+                                    • Ewing's
+                                    • Synovial Sarcoma
+    Elastin                         •Â Elastofibroma
+    Keratin                         •Â Metastatic bone disease
+                                    •Â Synovial sarcoma
+                                    •Â Chordoma
+                                    •Â Epitheloid sarcoma
+                                    •Â Adamantinoma
+    Factor VIII                     •Â Angiosarcoma
+    Smooth muscle actin             •Â Leiomyosarcoma
+    Desmin                          •Â Rhabdomyosarcoma
+    Myoglobin                       •Â Rhabdomyosarcoma
+    CK7                             •Â Breast CA
+                                    •Â Lung CA
+    CK125                           •Â Ovarian CA
+    CK20                            •Â Colon CA
+    TTF1                            •Â Lung CA
+                                    • Synovial sarcoma
+
+
+                                    • R habodymosarcoma
+    Vimentin
+                                    • L eiomyosarcoma
+
+
+                                    • Ewing Sarcoma
+    EMA                             •Â Synovial sarcoma
+
+
+
+
+Differential by Treatment
+
+                                                   NonOperative
+    Observation                        Fibrous dysplasia / osteofibrous dysplasia
+    (if asymptomatic)                  Enchondromas / Olliers / Marfucci's
+                                       Osteochondroma /MHE
+                                       NOF / Jaffe-Campanacci
+                                       Paget's
+                                       Eosinophillic Granuloma
+                                       Lipoma (soft tissue)
+    Bisphosphonate therapy             Metastatic bone disease (with wide resection and radiation)
+                                       Myeloma (with chemotherapy)
+                                       Paget's disease (with observation)
+                                       Fibrous dysplasia (with observation)
+    Radiation alone                    Solitary myeloma
+    Chemotherapy alone                 Lyphoma
+                                       Multiple myeloma
+                                                    Operative
+    Radiofrequency ablation            Osteoid osteoma
+    Aspiration and Injection           UBC
+    Curretage and Bone Grafting        GCT
+                                       ABC
+                                       Chondroblastoma
+                                       Chondromyxoid fibroma
+                                       Osteoblastoma
+                                       NOF(if symptomatic)
+    Marginal Resection                 Periosteal chondroma
+                                       Neurilemoma (soft tissue)
+                                       Nodular fasciitis (soft tissue)
+                                       Epidermal inclusion cyst
+                                       Glomus tumor
+    Wide Resection Alone               •Â Chondrosarcoma
+                                       •Â Parosteal osteosarcoma
+                                       •Â Chordoma
+                                       •Â Adamantinoma
+                                       •Â Squamous cell (if no mets)
+    Wide Resection + Irradiation       •Â Metastatic Bone Disease
+                                       •Â Soft tissue sarcoma-high grade (angiosarcoma, synovial sarcoma, liposarcoma, desmoid tumor,
+                                       MFH/fibrosarcoma)
+    Wide Resection + Chemotherapy      •Â Osteosarcoma
+                                       •Â Periosteal osteosarcoma
+                                       •Â Ewing's
+
+--- PDF page 448 ---
+
+•Â MFH / fibrosarcoma
+•Â Secondary sarcoma
+•Â Dedifferentiated chondrosarcoma
+•Â Rhabdomyosarcoma (exception to soft tissue sarcoma tx)
+
+
+
+
+    Created by:
+
+    Zaky Ortho

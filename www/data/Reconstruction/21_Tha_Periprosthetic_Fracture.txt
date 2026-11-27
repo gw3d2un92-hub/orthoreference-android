@@ -1,0 +1,404 @@
+
+--- PDF page 143 ---
+
+           21- Tha Periprosthetic Fracture
+                           Updated: Apr 25 2024
+
+
+
+summary
+  THA Periprosthetic Fractures are a complication of a total hip prosthesis
+  with increasing incidence as a result of increased arthroplasty procedures
+  and high-demands of elderly patients.
+  Diagnosis can be made with plain radiographs of the affected hip and
+  ipsilateral femur.
+  Treatment may be nonoperative or operative based on location of fracture,
+  implant stability and bone stock available.
+
+Epidemiology
+  Incidence
+     intraoperative fractures
+         3.5% of primary uncemented hip replacements
+         0.4% of cemented arthroplasties
+     postoperative fractures
+         0.1%
+         most common at stem tip
+
+Etiology
+  Classification
+     intraoperative fractures
+         femur
+         acetabulum
+     postoperative fractures
+         femur
+         acetabulum
+  Prevention
+     preoperative templating reduces risk of intraoperative fractures
+     adequate surgical exposure
+     special care when using cementless prosthesis in poor bone (RA,
+     osteoporosis)
+
+Intraoperative Acetabular Fractures
+
+--- PDF page 144 ---
+
+Introduction
+    incidence
+        cemented acetabular components
+            0.2%
+        cementless acetabular components
+            0.4%
+    mechanism
+        typically occurs during acetabular component impaction
+    risk factors
+        underreaming >2mm
+        elliptical modular cups
+
+
+
+
+     osteoporosis
+     cementless acetabular components
+     dysplasia
+     radiation
+Evaluation
+   must determine stability of implant
+Treatment
+
+--- PDF page 145 ---
+
+     observation alone
+       indications
+          if evaluated intraoperatively and found to be stable
+       postoperative care
+          consider protected weight-bearing for 8-12 weeks
+     acetabular revision with screws vs. ORIF
+       indications
+          if evaluated intraoperatively and found to be unstable
+       technique
+          addition of acetabular screws
+          may consider upgrading to "jumbo" cup
+
+
+
+
+          ORIF of acetabular fracture with revision of acetabular component
+             if posterior column is compromised, ORIF + revision is most
+             stable construct
+          may add bone graft from reamings if patient has poor bone stock
+        postoperative care
+          consider protected weight-bearing for 8-12 weeks
+
+Intraoperative Femur Fractures
+  Introduction
+      incidence
+         primary THA
+            0.1-5%
+         revision THA
+            3-21%
+
+--- PDF page 146 ---
+
+mechanism
+  proximal fractures
+
+
+
+
+     usually occur with bone preparation (ie aggressive rasping) and
+     prosthetic insertion
+     may occur during implant insertion from dimension mismatch
+  middle-region fractures
+     usually occur when excessive force is used during surgical
+     exposure or bone preparation
+  distal fractures
+
+--- PDF page 147 ---
+
+          usually occur when tip of a straight-stem prosthesis impacting at
+          femoral bow
+   risk factors
+       impaction bone grafting
+       female gender
+       technical errors
+       cementless implants
+       osteoporosis
+       revision
+       minimally invasive techniques (controversial)
+Presentation
+   change in resistance while inserting stem should raise suspicion for
+   fracture
+Classification
+   Vancouver classification (intraoperative)
+
+
+
+
+     considerations
+        location
+        pattern
+        stability of fracture
+     types
+        A - proximal metaphysis
+        B - diaphyseal
+        C - distal to stem tip (not amenable to insertion of longest revision
+        stem)
+     subtypes
+        1 - cortical perforation
+        2 - nondisplaced crack
+        3 - displaced unstable fracture pattern
+Imaging
+
+--- PDF page 148 ---
+
+   intraoperative radiographs are required when there is a concern for
+   fracture
+Treatment
+   stem removal, cabling, and reinsertion
+       indications
+          intraoperative longitudinal calcar split
+   trochanteric fixation with wires, cables, or claw-plate
+
+
+
+
+      indications
+         intraoperative, proximal femur fractures
+   removal of implant, insertion of longer stem prosthesis
+      indications
+         complete (two-part) fractures of middle region
+      technique
+         distal tip of stem must bypass distal extent of fracture by 2 cortical
+         diameters
+         may use cortical allograft struts for added stability
+   removal of implant, internal fixation with plate, reinsertion of
+   prosthesis
+      indications
+         distal fractures that cannot be bypassed with a long-stemmed
+         prosthesis
+
+--- PDF page 149 ---
+
+Vancouver Classification & Treatment -   Intraoperative Periprosthetic Fracture
+Type         Description                         Treatment
+
+             Proximal metaphysis, cortical          Bone graft alone (e.g. from acetabular
+A1
+             perforation                            reaming)
+
+
+
+                                                    C erclage wire before inserting stem
+                                                    (to prevent crack propagation)
+
+                                                    Ignore the fracture if fully porous
+             Proximal metaphysis,
+A2
+             nondisplaced crack                                  (provided
+                                                    coated stem is used
+
+                                                    there is no distal
+                                                    propagation)
+                                                    Fully porous coated stem, or tapered
+             Proximal metaphysis, displaced         fluted stem
+A3
+             unstable fracture                      W ires/cables/claw plate for isolated
+                                                    GT fractures
+
+
+
+
+             Diaphyseal, cortical perforation       Fully porous coated stem (bypass by 2
+B1
+             (usually during cement removal)        cortical diameters) ± strut allograft
+
+
+
+
+                                                    C erclage wire (if implant stable)
+
+                                                    F ully porous coated stem to bypass
+             Diaphyseal, nondisplaced crack
+             (from increased hoop stress            defect (if implant unstable) ± strut
+B2                                                  allograft
+             during broaching or implant
+             placement)                                          (if
+                                                    PWB and observation
+
+                                                    detected postop)
+
+
+
+
+B3           Diaphyseal, displaced unstable         Fully porous coated stem to bypass
+             fracture (usually during hip           defect ± strut allograft
+             dislocation, cement removal, stem
+             insertion)
+
+--- PDF page 150 ---
+
+     Distal to stem tip, cortical       M orcellized bone graft, fully porous
+C1   perforation (during cement         coated stem to bypass defect, strut
+     removal)                           allograft
+
+
+
+
+     Distal to stem tip, nondisplaced   C erclage wire, strut allograft
+C2
+     fracture
+
+
+
+
+C3   Distal to stem tip, displaced      ORIF
+     unstable fracture
+
+--- PDF page 151 ---
+
+Postoperative Femur fracture
+  Introduction
+      incidence
+
+--- PDF page 152 ---
+
+       0.1-3% for primary cementless total hip arthroplasties
+   etiology
+       early postoperative fractures
+          cementless prosthesis tend to fracture in the first six months
+          likely caused by stress risers during reaming and broaching
+          wedge-fit tapered designs cause proximal fractures
+          cylindrical fully porous-coated stems tend to cause a distal split in
+          the femoral shaft
+       late postoperative fractures
+          cemented prosthesis tend to fracture later (5 years out)
+          tend to fracture around the tip of the prosthesis or distal to it
+   risk factors
+       poor bone quality
+       cementless prostheses
+       compromised bone stock
+       revision procedures
+Classification
+   Vancouver classification (postoperative)
+       considerations
+          stability of prosthesis
+          location of fracture
+          quality of surrounding bone
+       pros
+          simple
+          validated
+       cons
+          often difficult to differentiate between B1 and B2 fractures based
+          on radiographs alone
+
+--- PDF page 153 ---
+
+Vancouver Classification & Treatment -   Postoperative Periprosthetic Fracture
+Type         Description                          Treatment
+
+
+
+
+                                                       Often requires treatment that
+             Fracture in greater trochanteric          addresses the osteolysis.
+             region.
+                                                       AG fractures with < 2cm
+             Commonly associated with                  displacement, treat nonoperatively
+             osteolysis.                               with partial WB and allow fibrous
+AG
+                                                       union.
+             AG (greater trochanter) fractures
+             caused by retraction, broaching,          AG fractures >2cm needs ORIF
+             actual implant insertion, previous hip    (loss of abductor function leads to
+             screws.                                   instability) with trochanteric
+                                                       claw/cables
+
+
+
+
+                                                       AL fractures are commonly treated
+AL           Fracture in lesser trochanteric region.
+                                                       non-operatively
+
+
+
+
+             Fracture around stem or just below it,    ORIF using cerclage cables and
+B1
+             with a well fixed stem                    locking plates
+
+--- PDF page 154 ---
+
+                                              Revision of the femoral component
+                                              to a long porous-coated cementless
+     Fracture around stem or just below it,   stems and fixation of the fracture
+B2   with a loose stem but good proximal      fragment.
+     bone stock
+                                              Revision of the acetabular
+                                              component if indicated
+
+
+
+
+                                              Femoral component revision with
+     Fracture around stem or just below it,
+                                              proximal femoral allograft (APC) or
+     with proximal bone that is poor
+B3                                            proximal femoral replacement
+     quality or severely comminuted
+                                              (PFR)
+
+
+
+
+C    Fracture occurs well below the           ORIF with plate (leave the hip and
+     prosthesis                               acetabular prosthesis alone)
+
+--- PDF page 155 ---
+
+Presentation
+   often result after low-energy trauma
+Treatment
+   nonoperative treatment with protected weight-bearing
+      indications
+         non-displaced periprosthetic fractures of greater trochanter
+         non-displaced fractures of lesser trochanter
+      technique
+         limiting abduction may decrease chances of displacement with
+         greater trochanter fractures
+   ORIF greater trochanter with wires, cables, or claw-plate
+
+--- PDF page 156 ---
+
+  indications
+     displaced periprosthetic fractures of the greater trochanter
+  technique
+     if osteolysis is present, use cancellous allograft to fill defects
+ORIF femoral shaft with locking plate and cerclage wires
+  indications
+     Vancouver B1 fractures
+     Vancouver C fractures
+  technique
+     typically place cerclage wires/cables proximally and bicortical
+     screws distal to stem
+     may use unicortical locking screws proximally
+     may add cortical strut allografts
+femoral component revision with long-stem prosthesis
+  indications
+     Vancouver B2 fractures
+     some Vancouver B3 fractures
+femoral component revision with proximal femoral allograft
+  indications
+     Vancouver B3 fractures in young patients
+femoral component revision with proximal femoral replacement
+  indications
+
+--- PDF page 157 ---
+
+Vancouver B3 fractures in elderly, low-demand patients
+
+
+
+                    Created by:
+
+                    Zaky Ortho

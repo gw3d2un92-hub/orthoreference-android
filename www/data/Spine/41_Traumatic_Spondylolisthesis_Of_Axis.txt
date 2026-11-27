@@ -1,0 +1,119 @@
+
+--- PDF page 378 ---
+
+ 41- Traumatic Spondylolisthesis Of Axis
+          Hangmans Fracture
+                           Updated: Jun 23 2021
+
+
+
+summary
+  Traumatic Spondylolisthesis of Axis, also known as a Hangman's Fracture,
+  is a traumatic fracture of the bilateral pars interarticularis of C2.
+  Diagnosis is made with CT of the cervical spine.
+  Treatment may be C-collar immobilization, halo immobilization, or surgical
+  stabilization depending on displacement, angulation, and fracture stability.
+
+Etiology
+  Mechanism
+    hyperextension
+       leads to fracture of pars
+    secondary flexion
+       tears PLL and disc allowing subluxation
+  Associated injuries
+    30% have concomitant c-spine fx
+
+Presentation
+  Symptoms
+    neck pain
+  Physical exam
+    patients are usually neurologically intact
+
+Imaging
+  Radiographs
+    flexion and extension radiographs show subluxation
+
+--- PDF page 379 ---
+
+  CT
+    study of choice to delineate fracture pattern
+  MRA
+    consider if suspicious of a vascular injury to the vertebral artery
+
+Classification
+
+--- PDF page 380 ---
+
+     Levine and Edwards Classification
+
+     (based on mechanism of injury)
+
+                               Mechanism                  Characteristics            Treatment
+                                                          < 3mm horizontal
+                                                          displacement C2/3
+     Type I
+                               Axial compression and      No angulation
+                                                                                     Rigid collar x 4-6 weeks
+                               hyperextension             C2/3 disc remains
+                                                          intact
+
+                                                          S table fx pattern
+                                                          > 3mm of horizontal        If < 5 mm displacement,
+                                                          displacement               reduction with traction then halo
+                                                                                     immobilization x 6-12 weeks
+                                                          Significant angulation
+     Type II
+                               Hyperextension and axial                              If > 5mm displacement,Â
+                                                          Vertical fracture line
+                               load followed by rebound                              displacement, surgery or
+                               flexion                    C2/3 disc and PLL are      prolonged traction
+                                                          disrupted
+                                                                                     Usually heal despite
+                                                          U nstable fracture         displacement (autofuse C2 on
+                                                          pattern                    C3)
+
+                                                          No horizontal              Avoid traction in Type IIA.
+     Type IIA                                             displacement               Reduction with gentle axial load
+                               Flexion-distraction                                   + hyperextension, then
+                                                          Horizontal fracture line
+                                                                                     compression halo
+                                                          Significant angulation     immobilization for 6-12 weeks.
+
+                                                          Type I fracture with
+     Type III                                             associated bilateral
+                               Flexion-distraction        C2-3 facet dislocation     Surgical reduction of facet
+                               followed by                                           dislocation followed by
+                               hyperextension             Rare injury                stabilization required.
+
+                                                          pattern
+
+Treatment
+  Nonoperative
+    rigid cervical collar x 4-6 weeks
+       indications
+          Type I fractures (< 3mm horizontal displacement)
+    closed reduction followed by halo immobilization for 8-12 weeks
+       indications
+          Type II with 3-5 mm displacement
+          Type IIA
+       reduction technique
+          Type II use axial traction combined + extension
+          Type IIA use hyperextension (avoid axial traction in Type IIA)
+  Operative
+    reduction with surgical stabilization
+       indications
+
+--- PDF page 381 ---
+
+   Type II with > 5 mm displacement and severe angulation
+   Type III (facet dislocations)
+technique
+   anterior C2-3 interbody fusion
+   posterior C1-3 fusion
+   bilateral C2 pars screw osteosynthesis
+
+
+
+                      Created by:
+
+                      Zaky Ortho

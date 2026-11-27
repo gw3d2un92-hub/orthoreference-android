@@ -1,0 +1,191 @@
+
+--- PDF page 505 ---
+
+                        83- Thumb Hypoplasia
+                                   Updated: May 22 2021
+
+
+Images
+
+
+
+
+  summary
+    Thumb Hypoplasia is the congenital underdevelopment of the thumb frequently
+    associated with partial or complete absence of the radius.
+    Diagnosis is made clinically with hypoplasia of the thumb and thenar musculature.
+    Radiographs are helpful in determining m usculotendinous versus osseous
+    deficiencies.
+    Treatment may be observation, soft tissue reconstruction, pollicization, or amputation
+    depending on the level of the deficit and presence of carpometacarpal joint instability.
+
+  Epidemiology
+    Incidence
+       1/100,000 live births
+    Demographics
+       male = female
+    Anatomic location
+       bilateral involvement in ~60% of patients
+       right hand more common than left
+
+  Etiology
+    Pathophysiology
+      exact cause during embryologic development has yet to be elucidated
+    Associated anomalies
+      greater than 80% of patients will have associated anomalies including
+         VACTERL
+         Holt-Oram
+         thrombocytopenia-absent radius (TAR)
+
+--- PDF page 506 ---
+
+          Fanconi anemia
+
+Classification
+  Treatment algorithm depends on presence of carpometacarpal joint stability
+      Blauth Classification
+
+      Type        Description                                                Treatment
+
+                  Minor hypoplasia
+
+      Type
+                  All musculoskeletal and                                    No surgical treatment
+      I           neurovascular components of the digit                      required
+
+                  are present, just small in size
+                  All of the osseous structures are present (may be small)   Stabilization of MCP joint
+
+      Type
+                  MCP joint ulnar collateral ligament                        Release of first
+      II          instability                                                web space
+                  Thenar hypoplasia                                          Oppensplasty
+                  Musculotendinous and osseous deficiencies                  Stabilization of MCP joint
+
+      Type
+                  CMC joint intact                                           Release of first
+      IIIA        Absence of active motion at the MCP                        web space
+                  or IP joint                                                Oppensplasty
+                  Musculotendinous and osseous deficiencies.
+
+                  Basal metacarpal aplasia with deficient
+      Type        CMC joint                                                  Thumb amputation &
+      IIIB                                                                   pollicization
+                  Absence of active motion at the MCP
+                  or IP joint.
+
+                  Floating thumb
+      Type
+      IV
+                  Attachment to the hand by the skin                         Thumb amputation &
+                                                                             pollicization
+                  and digital neurovascular structures
+
+
+
+      Type                                                                   Thumb amputation &
+                  Complete absence of the thumb
+      V                                                                      pollicization
+
+
+
+
+Presentation
+  Physical exam
+    inspection
+       extrinsic tendon abnormalities
+           pollex abductus
+              flexor pollicus longus attaches to normal insertion and the extensor tendon
+
+--- PDF page 507 ---
+
+            hypoplasia of thenar musculature
+
+
+
+
+        absence of skin creases indicates muscle or tendon abnormalities
+        excessive abduction of MCP joint
+     range of motion and instability
+        ulnar collateral ligament laxity
+        web-space tightness
+     evaluation for associated anomalies is essential
+        cardiac
+           auscultation
+           echocardiography
+        kidneys
+           ultrasound
+        abdomen
+           ultrasound
+
+Imaging
+  Radiographs
+    recommended views
+       bilateral films of hand, wrist and forearm
+
+Studies
+  Labs
+    peripheral blood smear and complete blood count
+        important to rule out Fanconi anemia
+  Additional studies
+    chromosomal challenge test
+        detects Fanconi anemia before bone marrow failure
+
+Treatment
+  Nonoperative
+
+--- PDF page 508 ---
+
+    observation
+       indications
+          Type I hypoplasia where augmentation of thenar musculature (thumb
+          abduction) is not necessary
+  Operative
+    opposition tendon transfer (opponensplasty)
+       indications
+          Type I hypoplasia with insufficient thumb abduction
+    release of first web space, opposition transfer, stabilization of MCP joint
+       indications
+          Type II and IIIA hypoplasia
+    pollicization
+       indications
+          Type IIIB, IV, V hypoplasia
+
+Techniques
+  Opponensplasty (opposition transfer)
+     technique
+        performed using
+           flexor digitorum superficialis or
+           abductor digiti minimi
+  First web space deepening
+     technique
+        usually performed with Z-plasty
+  Stabilization of MCP joint
+     technique
+        three options
+           fusion
+           reconstruction of UCL with FDS
+           reconstruction of UCL with free tendon graft
+  Pollicization
+
+
+
+
+     technique
+        plan skin incision to avoid skin grafts
+        isolate index finger on its neurovascular bundles
+        detach first dorsal and palmar interosseous muscles
+
+--- PDF page 509 ---
+
+shorten digit by removing index finger metacarpal and epiphyseal plate
+stabilize index MCP joint
+reattach and balance musculotendinous units
+reconstruct long extensor tendons
+rebalance flexor tendons
+
+
+
+                            Created by:
+
+                            Zaky Ortho

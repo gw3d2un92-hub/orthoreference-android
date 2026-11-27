@@ -1,0 +1,511 @@
+
+--- PDF page 218 ---
+
+                                         46- Antibiotic Classification And Mechanism
+                                                                                                                         Updated: Mar 22 2024
+
+
+
+
+Overview of By Mechanism
+ PENICILLINS           CEPHALOSPORINS           FLUOROQUINOLONES AMINOGLYCOSIDES MONOBACTAMS CARBAPENEMS MACROLIDES                              OTHER
+Natural                  First generation       Ciprofloxacin (Cipro)     Amikacin             Aztreonam       Ertapenem    Azithromycin     Vancomycin
+                                                Levofloxacin (Levaguin)   Gentamicin                           Imienem      Clarithromycin   Rifampin
+Penicillin G       Cephalothin
+                                                Moxifloxacin (Avelox)     Kanamycin                            Meropenem    Dirithromycin    Doxycycline
+Penicillin-VK      Cefazolin (Ancef, Kefzol)
+                                                Norfloxacin               Neomycin                                          Erythromycin     Linezolid
+                   Cephapririn
+                                                                          Tobramycin                                        Clindamycin      Tetracycline
+                   Cephalexin (Keflex)
+                                                                                                                                             Trimethoprim/
+                   other
+                                                                                                                                             sulfamethoxacole
+  Penicillinase        Second Generation
+   Resistant
+Methicillin        Cefacor
+Nafcillin          Cefotetan (Cefotan)
+Oxacillin          other
+other
+Aminopenicillins         Third Generation
+Ampicillin         Ceftriaxone (Rocephin)
+                   other
+                        Fourth Generation
+                   Cefpirome
+
+
+                   Cefepime
+                                                                                                                           Antibiotic Grouping By Mechanism
+                                                                                       Cell Wall Synthesis                            Penicillins
+                                                                                                                                      Cephalosporins
+                                                                                                                                      Vancomycin
+                                                                                                                                      Beta-lactamase Inhibitors
+                                                                                                                                      Carbapenems
+                                                                                                                                      Aztreonam
+                                                                                                                                      Polymycin
+                                                                                                                                      Bacitracin
+                                                                                       Protein Synthesis Inhibitors
+                                                                                                                                      Inhibit 30s Subunit
+                                                                                                                                      Aminoglycosides (gentamicin)
+                                                                                                                                      Tetracyclines
+
+                                                                                                                                      Inhibit 50s Subunit
+                                                                                                                                      Macrolides
+                                                                                                                                      Chloramphenicol
+                                                                                                                                      Clindamycin
+                                                                                                                                      Linezolid
+                                                                                                                                      Streptogramins
+                                                                                       DNA Synthesis Inhibitors                       Fluoroquinolones
+                                                                                                                                      Metronidazole
+                                                                                       RNA synthesis Inhibitors                       Rifampin
+                                                                                       Mycolic Acid synthesis inhibitors              Isoniazid
+                                                                                       Folic Acid synthesis inhibitors                Sulfonamides
+                                                                                                                                      Trimethoprim
+
+
+Antibiotic Classification & Indications
+                                                                      Inhibits Cell Wall Synthesis
+                                                                                 Penicillins
+                                                   (bactericidal: blocks cross linking via competitive inhibition of the
+                                                                        transpeptidase enzyme)
+                                                    Class/Mechanism                     Drugs          Indications (**Drug Toxicity
+                                                                                                            of Choice)
+                                                                              Penicillin G                                 Hypersensitivity
+                                               Penicillin                     Aqueous penicillin G    Strep. pyogenes      reaction
+                                                                              Procaine penicillin G                        Hemolytic anemia
+                                                                              Benzathine penicillin G
+                                                                              Penicillin V
+                                                                                                      (Grp.A) **
+                                                                                                      Step. agalactiae
+                                                                                                      (Grp.B)**
+
+--- PDF page 219 ---
+
+                                                                                 C.
+                                                                                 perfringens(Bacilli)**
+                                                     Ampicillin                                         Above
+Aminopenicillins                                     Amoxicillin                 Above +
+                                                                                 ? Gram-negative:
+                                                                                 E. faecalis **
+                                                                                 E. Coli **
+                                                     Methicillin                 Above +                               Above +
+Penicillinase-resistant-                             Nafcillin                                                         Interstitial nephritis
+                                                     Oxacillin                   PCNase-producing    Staph.
+penicillins                                          Cloxacillin
+                                                 aureus
+                                                     Dicloxacillin
+
+                                  Carbenicillin                        Above
+Antipseudomonal                   Ticarcillin    Above +
+                                  Piperacillin
+penicillins                                      Pseudomonas
+                                                 aeruginosa**
+                                Cephalosporins
+(bactericidal: inhibits bacterial cell wall synthesis via competitive inhibition
+                        of the transpeptidase enzyme)
+                                  Cefazolin                            Allergic reaction
+1st generation                    Cephalexin     Staph. aureus **      Coombs-positive
+                                                                       anemia (3%)
+                                                 Staph. epidermidis
+                                                 **
+                                                                                 Some Gram-negatives:
+
+                                                                                 E. Coli
+                                                                                 Klebsiella
+                                                     Cefoxitin                   Above +                               Allergic Reaction
+2nd generation                                       Cefaclor                    ? Gram-negative                       ETOH Disulfiram
+                                                     Cefuroxime                                                        reaction
+                                                     Ceftriaxone                 Above +                               Allergic Reaction
+3rd generation                                       Cefotaxime                  ? Gram-negative                       ETOH Disulfiram
+                                                     Ceftazidime                                                       reaction
+                                                                Pseudomonas
+                                                     Cefepime (4th generation)
+
+
+                                    Other Cell Wall Inhibitors
+                                                Vancomycin                                                             Red man syndrome
+Vancomycin (bactericidal: disrupts peptioglycan                 MRSA**                                                 Nephrotoxicity
+cross-linkage)                                                                                                         Ototoxicity
+                                                                PCN/Ceph
+                                                                allegies**
+                                                                S. aureus
+                                                                S. epidermidis
+                                                Clavulanic Acid                                                        Hypersensitivity
+Beta-lactamase Inhibitors Sulbactam                             S aureus**                                             Reaction
+(bactericidal: blocking cross linking)               Tazobactam                  S epidermis**                         Hemolytic anemia
+                                                                                 E.Coli**
+                                                                                 Klebsiella**
+                                                     Imipenem (+ cilastatin)     Broadest activity of any antibiotic
+Carbapenems                                          Meropenem                   (except MRSA, Mycoplasma)
+                                                     Doripenem
+                                                     Ertapenem
+                                                     Aztreonam                   Gram-negative rods
+Aztreonam                                                                        Aerobes
+                                                                                 Hospital-acquired infections
+
+                                                     Polymyxin B                 Topical Gram-negative infections
+Polymyxins                                           Polymyxin E
+
+                                                     Bacitracin                  Topical Gram-positive infections
+Bacitracin
+                                              Protein Synthesis Inhibition
+                                              Anti-30S ribosomal subunit
+                                                     Gentamicin                  Aerobic Gram-negatives                Nephrotoxicity
+Aminoglycosides                                      Neomycin                                                          Ototoxicity
+(bactericidal: irreversible binding to 30S)          Amikacin                    Enterobacteriaceae
+                                                     Tobramycin
+                                                     Streptomycin                Pseudomonas
+                                                     Tetracycline                                   Hepatotoxicity
+Tetracyclines                                        Doxycycline                 Rickettsia         Tooth discoloration
+(bacteriostatic: blocks tRNA)                        Minocycline                 Mycoplasma                            Impaired growth
+                                                     Demeclocycline              Spirochetes (Lyme's disease)          Avoid in children <
+                                                                                                                       12 years of age
+
+
+                                              Anti-50S ribosomal subunit
+                                                     Erythromycin                                                      Coumadin
+Macrolides                                           Azithromycin
+                                                     Clarithromycin
+                                                                    Streptococcus                                      Interaction
+                                                                                                                       (cytochrome P450)
+(bacteriostatic: reversibly binds 50S)
+                                                                    H. influenzae
+
+--- PDF page 220 ---
+
+                                                                                                                      Mycoplamsa
+                                                                                                                      pneumonia
+                                                                                        Chloramphenicol                                                       Aplastic Anemia
+             Chloramphenicol                                                                                          H influenzae                            Gray Baby
+             (bacteriostatic)                                                                                         Bacterial Meningitis                    Syndrome
+                                                                                                                      Brain absces
+                                                                                        Clindamycin                                                           Pseudomembranous
+             Lincosamide                                                                                              Bacteroides fragilis colitis
+             (bacteriostatic: inhibits peptidyl transferase by interfering with amino                                                      Hypersensitivity
+             acyl-tRNA complex)                                                                                       S aureus             Reaction
+
+
+                                                                                                                      Coagulase-negative
+                                                                                                                      Staph & Strep
+                                                                                                                      Excellent Bone
+                                                                                                                      Penetration
+                                                                                        Linezolid                     Resistant Gram-positives
+             Linezolid
+             (variable)
+                                                                                        Quinupristin                  VRE
+             Streptogramins                                                             Dalfopristin                  GAS and S. aureus skin infections
+
+
+                                        DNA Synthesis Inhibitors
+                                          Fluoroquinolones
+                 (bactericidal: inhibit DNA gyrase enzyme, inhibiting DNA synthesis)
+                                             Nalidixic acid                        Phototoxicity
+             1st generation                                 Steptococcus           Achilles tendon
+                                                                                   rupture
+                                                            Mycoplasma             Impaired fracture
+                                                                                   healing
+
+                                                            Aerobic Gram +
+                                             Ciprofloxacin                         as above
+             2nd generation                  Norfloxacin
+                                             Enoxacin
+                                                            As Above + Pseudomonas
+
+                                                                                        Ofloxacin
+                                                                                        Levofloxacin
+                                                                                        Gatifloxacin                  As above + Gram-positives               as above
+             3rd generation
+                                                                                        Moxifloxacin                  As above + Gram-positives + anaerobes   as above
+             4th generation                                                             Gemifloxacin
+
+
+                                                                            Other DNA Inhibitors
+                                                                                        Metronidazole (Flagyl)        Anaerobics                              Seizures
+             Metronidazole (bacteridical: metabolic                                                                                                           Crebelar dysfunction
+             biproducts disrupt DNA)                                                                                                                          ETOH disulfram
+                                                                                                                                                              reaction
+
+
+                                                        RNA Synthesis Inhibitors
+                                                                   Rifampin                                                                                   Body fluid
+             Rifampin (bactericidal: inhibits RNA transcription by                               Staphylococcus                                               discoloration
+             inhibiting RNA polymerase)                                                                                                                       Hepatoxicity (with
+                                                                                                 Mycobacterium (TB)                                           INH)
+
+
+                                                    Mycolic Acids Synthesis Inhibitors
+                                                                   Isoniazidz                    TB
+             Isoniazid                                                                           Latent TB
+
+
+                                                     Folic acid Synthesis Inhibitors
+                                                                   Trimethoprim/Sulfamethoxazole UTI organisms                                                Thrombocytopenia
+             Trimethoprim/Sulfonamides (SMX)                                                                                                                  Avoid in third
+             (bacteriostatic: inhibition with PABA)                Sulfisoxazole                 Proteus                                                      trimester of
+                                                                   Sulfadiazine                                                                               pregnancy
+                                                                                                 Enterobacter
+                                                                   Pyrimethamine                 Malaria
+             Pyrimethamine
+                                                                                                 T. gondii
+Bacteria Overview
+                                                         Gram Postive Cocci
+                                                                      Staph. aureus
+                                              Staphylococcus          MSSA
+                                                                                                                 MRSA
+                                                                                                                 Staph. epidermis
+                                                                                                                 Staph saprophyticus
+                                              Streptococcus                                                      Strep pneumoniae
+                                                                                                                 Strep pyogenes (Group A)
+                                                                                                                 Strep agalacticae (Group B)
+                                                                                                                 Strep viridans
+                                                                                                                 Strep Bovis (Group D)
+                                              Enterococci                                                        E. faecalis (Group D strep)
+
+
+                                                        Gram Positive Bacilli
+                                                                      Bacillus anthracis
+                                              Spore Forming           Bacillus cereus
+                                                                                                                 Clostridium tetani
+                                                                                                                 Clostridium botulinum
+                                                                                                                 Clostridium perfringens
+                                                                                                                 Clostridium difficile
+
+--- PDF page 221 ---
+
+                                                                                                      Corynebacterium diphtheriae
+                                                       Non-Spore Forming       Listeria monocytogenes
+
+
+                                                                 Gram Negative Cocci
+                                                       Neisseria                                      Neisseria meningitidis
+                                                                                                      Neisseria gonorrhoeae
+
+
+                                                                             Gram Negative Bacilli
+                                                                                                      Escherichia coli
+                                                       Enterics                                       Salmonella typhi
+                                                                                                      Salmonella enteridis
+                                                                                                      Shigella dysenteriae
+                                                                                                      Klebsiella pneumoniae
+                                                                                                      Serratia
+                                                                                                      Proteus
+                                                                                                      Campylobacter jejuni
+                                                                                                      Vibrio cholerae
+                                                                                                      Vibrio parahaemolyticus/vulnificus
+                                                                                                      Helicobacter pylori
+                                                                                                      Pseudomonas aeruginosa
+                                                                                                      Bacteroides fragilis
+                                                       Respiratory bacilli                            Haemophilus influenzae
+                                                                                                      Haemophilius ducreyi
+                                                                                                      Bordatella pertussis
+                                                       Zoonotic bacilli                               Yersinia enterocolitica
+                                                                                                      Yersinia pestis
+                                                                                                      Brucella
+                                                                                                      Francisella tularensis
+                                                                                                      Pasteurella multocida
+                                                                                                      Bartonella henselae
+
+
+                                                       Other                                          Gardnerella vaginalis
+
+                                                                                     Other Bacteria
+
+
+                                                       Mycobacteria                                   Mycobacterium tuberculosis
+
+                                                                                                      Mycobacterium leprae
+                                                                                                      MOTTS
+
+
+                                                       Spirochetes                                    Borrelia burgdorferi
+
+                                                                                                      Leptospira interrogans
+                                                                                                      Treponema pallidum
+                                                                                                      Chlamydia trachomatis
+                                                       Chlamydiaceae                                  Chlamydophila
+
+                                                                                                      Rickettsia
+                                                                                                      Ehrlichia
+
+
+                                                       Mycoplasmataceae                               Mycoplasma pneumoniae
+                                                                                                      Ureaplasma urealyticum
+                                                                                                      Actinomyces israelii
+                                                       Fungus-like Bacteria                           Nocardia
+
+
+
+Antibiotic Resistance Mechanisms
+  Bacteria develop ability to hydrolyze these drugs using ß lactamase
+        confers resistance to penicillin
+
+        e.g. E. coli, Staph epidermidis, Pseudomonas aeruginosa, Klebsiella pneumoniae
+
+        add ß lactamase inhibitor   e.g. clavulanic acid in amoxicillin-clavulanate (Augmentin)
+   Genetic mutation of   mecA
+        carried by Staphylococcal cassette chromosome (SCCmec) mobile genetic unit
+
+        a bacterial gene encoding a penicillin-binding protein (PBP2a).
+
+              PBP2a has reduced affinity for antibiotics
+
+              confers resistance to methicillin, oxacillin, nafcillin
+
+              e.g. MRSA
+
+                    SCCmec type IV has less genetic elements and is specific to CA-MRSA, making CA-MRSA less multi-drug resistant
+
+   Altered cell wall permeability
+
+        confers resistance to tetracyclines, quinolones, trimethoprim and    ß lactam antibiotics
+   Creation of biofilm barrier
+        provides an environment where offending bacteria can multiply safe from the hoste immune system
+
+              Salmonella
+
+              Staph epidermidis
+
+   Active efflux pumps
+        confers resistance to erythromycin and tetracycline
+
+        e.g. msrA gene in Staph
+
+   Altered peptidoglycan subunit (altered D-alanyl-D-alanine of NAM/NAG-peptide)
+        confers resistance to vancomycin
+
+        e.g. vancomycin resistant enterococcus (VRE)
+
+--- PDF page 222 ---
+
+   Ribosome alteration
+        erm gene confer inducible resistance to MLS (macrolide lincosamide streptogranin) agents via methylation of 23s rRNA
+
+        demonstrate using    D zone test
+
+
+
+
+              for inducible clindamycin resistance in Staph and beta hemolytic Strep
+
+
+
+Penicillins
+   Mechanism
+
+        interferes with bacterial cell wall synthesis
+
+   Subclassification and tested examples
+
+        natural
+              penicillin G
+
+        penicillinase-resistant
+              methicillin (Staphcillin)
+
+        aminopenicillins
+              ampicillin (Omnipen, Polycillin)
+
+
+
+Cephalosporins
+  Overview
+    bactericidal
+  Mechanism
+    disrupts the synthesis of the peptidoglycan layer of bacterial cell walls
+              does so through competitive inhibition on PCB (penicllin binding proteins)
+
+              peptidoglycan layer is important for cell wall structural integrity.
+
+        same mechanicsm of action as beta-lactam antibiotics (such as penicillins)
+
+   Subclassification and tested examples
+
+        first generation
+              cefazolin (Ancef, Kefzol)
+
+        second generation
+              cefaclor (Ceclor)
+
+        third generation
+              cefriazone (Rocephin)
+
+--- PDF page 223 ---
+
+        fourth generation
+              cefepime (Maxipime)
+
+
+
+Fluoroquinolones
+   Mechanism
+      blocks DNA replication via inhibition of DNA gyrase
+   Side effects
+      inhibit early fracture healing through toxic effects on chondrocytes
+      increased rates of tendinitis , with special predilection for the Achilles tendon.
+         tenocytes in the Achilles tendon have exhibited degenerative changes when viewed
+         microscopically after fluoroquinolone administration.
+         recent clinical studies have shown an increased relative risk of Achilles tendon rupture of 3.7.
+   Subclassification and tested examples
+
+        ciprofloxacin (Cipro)
+
+        levofloxacin (Levaquin)
+
+
+
+Aminoglycosides
+  Mechanism
+    bactericidal
+    inhibition of bacterial protein synthesis
+       work by binding to the 30s ribosome subunit, leading to the misreading of mRNA . This
+       misreading results in the synthesis of abnormal peptides that accumulate intracellularly and
+       eventually lead to cell death. These antibiotics are bactericidal .
+   Subclassification and tested examples
+
+        gentamicin (Garamycin)
+
+
+
+Vancomycin
+  Coverage
+     gram-positive bacteria
+  Mechanism
+     bactericidal
+     an inhibitor of cell wall synthesis
+  Resistance
+     increasing emergence of vancomycin-resistant enterococci has resulted in the development of
+     guidelines for use by the (CDC)
+     indications for vancomycin
+        serious allergies to penicillins or beta-lactam antimicrobials
+        serious infections caused by susceptible organisms resistant to penicillins (MRSA, MRSE)
+        surgical prophylaxis for major procedures involving implantation of prostheses in institutions
+        with a high rate of MRSA or MRSE
+
+Rifampin
+   Most effective against intracellular phagocytized Staphylococcus aureus in macrophages
+
+
+
+Linezolid
+   Linezolid binds to the 23S portion of the 50S subunit and acts by preventing the formation of the initiation complex between the the 30S and 50S subunits of the ribosome
+
+
+
+Splenectomy
+  Splenectomy patients or patients with functional hyposplenism require the following vaccines and/or
+  antibiotics
+
+--- PDF page 224 ---
+
+Pneumococcal immunization
+Haemophilus influenza type B vaccine
+Meningococcal group C conjugate vaccine
+Influenza immunization
+Lifelong prophylactic antibiotics (oral phenoxymethylpenicillin or erythromycin)
+
+
+
+
+                                         Created by:
+
+                                          Zaky Ortho

@@ -1,0 +1,237 @@
+
+--- PDF page 479 ---
+
+       58- Cervical Lateral Mass Fracture
+                   Separation
+                           Updated: Jun 23 2021
+
+
+
+Summary
+  Cervical Lateral Mass Fracture Separations of the lateral mass-facet are
+  uncommon cervical spine injuries characterized by a high degree of
+  instability and neurological deficits.
+  Diagnosis is made with CT scan of the cervical spine.
+  Treatmet is usually posterior decompression and two-level instrumented
+  fusion.
+
+Epidemiology
+  Demographics
+    male : female ratio = 2:1
+    mean age 35 yrs (20-70yrs)
+  Anatomic location
+    C6 > C5 > C7 > C4 > C3
+
+Etiology
+  Pathophysiology
+    mechanism of injury
+       traffic accident, falls, heavy object landing on head
+       hyperextension, lateral compression and rotation of the cervical spine
+  Associated conditions
+    instability
+       affect 2 levels
+           because of involvement of the superior facet and inferior facet on
+           either side of the fractured articular mass
+    anterior translation (listhesis)
+       fractured vertebrae (77%)
+       superior adjacent vertebrae (24%)
+       inferior adjacent vertebrae (10%)
+    coronal translation (33%)
+    vertebral body collapse (33%)
+
+--- PDF page 480 ---
+
+         lower in Type A Separation fracture subtypes
+
+Classification
+  Kotani Classification
+
+--- PDF page 481 ---
+
+     Kotani Classification
+
+                                                                           Rates of
+                                                            Rates of       Anterior
+     Fracture                Fracture                       Anterior
+                                                                           Translation
+     Type                    Description                    Translation
+                                                            (same level)   (adjacent
+                                                                           level)
+
+
+
+
+     Type A -                2 fracture lines of
+     Separation              unilateral lamina and          91%            20%
+     fracture                pedicle
+
+
+
+
+     Type B -                Multiple fracture lines
+     Comminution             with lateral wedging in                       50%
+     type                    coronal plane
+
+
+
+
+                             Vertical fracture line in
+                             the coronal plane, with
+     Type C - Split
+                             invagination of the            80%            0%
+     type
+                             superior articular process
+                             of the caudal vertebra
+
+
+
+
+                             Bilateral horizontal
+                             fracture lines of the pars
+     Type D -
+                             interarticularis, leading to
+     Traumatic                                              100%           50%
+                             separation of the
+     spondylolysis
+                             anterior-posterior spinal
+                             elements
+
+
+
+Presentation
+
+--- PDF page 482 ---
+
+  History
+     commonest mechanisms (Allen and Ferguson classification)
+        extension-compression
+        lateral flexion
+            results in Type B Comminuted subtype
+        flexion-distraction
+  Symptoms
+     neurologic symptoms common (up to 66%)
+        radicular pain, radiculopathy or spinal cord injury/myelopathy
+        can be classified by Frankel grade or ASIA impairment scale
+  Physical exam
+     inspection
+        torticollis, paravertebral muscle spasm
+     neurovascular
+        radicular pain and numbness
+        myelopathy
+
+Imaging
+  Radiographs
+     recommended views
+        AP, lateral, oblique views
+     findings
+        disc space narrowing
+        often difficult to detect on plain radiographs
+        instability
+            >3.5mm displacement
+            >10deg kyphosis
+            >10deg rotation difference compared with adjacent vertebra
+     sensitivity and specificity
+        low sensitivity
+            38% pickup rate on plain radiographs
+  CT
+     indications
+        to further evaluate fracture morphology
+            fracture line extends
+               rostrally/caudally into adjacent superior/inferior facets
+               ventrally into foramen transversarium, transverse process and
+               pedicle
+               dorsally into lamina
+
+--- PDF page 483 ---
+
+    findings
+       translation of fractured/adjacent vertebrae in sagittal and coronal
+       planes
+       uncovertebral joint subluxation
+       degree of vertebral body destruction
+  MRI
+    findings
+       disruption of ligaments
+          50-75% rupture of anterior longitudinal ligament ( ALL )
+          30-35% disruption of posterior longitudinal ligament (PLL)
+          10-75% disruption interspinous and supraspinous ligaments (ISL
+          and SSL)
+       disruption of intervertebral disc
+       bone bruising
+
+Treatment
+  Nonoperative
+    NSAIDS, rest, immobilization
+       indications
+          stable injuries without neurological deficit
+          hyperextension/rotation is poorly immobilized in a halo
+       techniques
+          Miami J collar
+          halo vest
+       outcomes
+          long term results of non-operative treatment are less desirable
+          may be successful in the absence of instability
+          surveillance is necessary to detect late instability and persistent
+          pain
+          spontaneous fusion rate is only 20%
+  Operative
+    posterior decompression and two-level instrumented fusion
+       indications
+          most cases require surgery
+          main injured structures are posterior, thus preferred approach is
+          posterior
+          also indicated for nonoperatively managed cases with late
+          instability and persistent pain
+       techniques
+
+--- PDF page 484 ---
+
+      two-level lateral mass or pedicle screw and rod fixation
+
+
+
+
+      lateral mass plating
+
+
+
+
+   outcomes
+      risk of anterior disc space collapse and late kyphotic deformity
+      midline fusion does not control rotation
+two-level ACDF
+   indications
+      if mostly reduced and dont need posterior approach to obtain direct
+      reduction
+      controls anterior collapse and rotation
+   techniques
+      using iliac crest bone graft
+single posterior pedicle screw
+
+
+
+
+  indications
+      Type A Separation fracture without instability
+anterior and posterior decompression and fusion
+  indications
+
+--- PDF page 485 ---
+
+           if additional anterior column support is needed
+           if anterior approach is attempted initially, with unsuccessful
+           reduction because of complicated fracture morphology or late
+           presentation
+
+Complications
+  Vertebral artery injury
+     from pedicle screw placement
+  Late kyphotic deformity
+  Late instability (anterior translation)
+  Chronic neck pain and radiculopathy
+
+
+
+                                 Created by:
+
+                                 Zaky Ortho

@@ -1,0 +1,184 @@
+
+--- PDF page 349 ---
+
+     47- Fibular Deficiency Anteromedial Bowing
+                                   Updated: Jun 14 2021
+
+
+Images
+
+
+
+
+  summary
+    Fibular Deficiency is a congenital condition caused by shortening or absence of the
+    fibula which typically presents with anteromedial bowing of the tibia and a leg length
+    discrepancy.
+    Diagnosis is made with radiographs of the tibia.
+    Treatment may be observation or operative depending on degree of fibular deficiency,
+    presence and severity of bowing, and severity of leg length discrepancy.
+
+  Epidemiology
+    Anatomic location
+      three types of tibial bowing exist in children and are described based on the
+      deformity apex
+         anterolateral bowing (neurofibromatosis)
+         posteromedial bowing (physiologic)
+         anteromedial bowing (this topic)
+
+  Etiology
+    Fibular deficiency
+       consists of shortening or entire absence of the fibula
+       previously known as fibular hemimelia
+       the most common congenital long bone deficiency
+       usually involves the entire limb
+    Genetics
+
+--- PDF page 350 ---
+
+    no known inheritance pattern
+    linked to sonic hedge-hog gene
+  Associated conditions
+    anteromedial tibial bowing
+
+
+
+
+         most common cause is fibular hemimelia
+     ankle instability
+         secondary to a ball and socket ankle
+     talipes equinovalgus
+     tarsal coalition (50%)
+     absent lateral rays
+     femoral abnormalities (PFFD, coxa vara)
+     developmental dysplasia of the hip
+     cruciate ligament deficiency
+     genu valgum
+         secondary to lateral femoral condyle hypoplasia
+     significant leg length discrepancy
+
+
+
+
+         shortening of femur and/or tibia
+
+Classification
+
+--- PDF page 351 ---
+
+Achterman & Kalamchi
+  based on amount of fibula present
+   Achterman and Kalamchi Classification
+
+             Characteristics                                            Treatment
+
+
+
+
+                                                                        Heel lift (if LLD >2cm)
+             A portion of fibula remains present but proximal fibular
+   Type
+             epiphysis is distal to level of proximal tibial physis     Contralateral epiphysiodesis
+   IA
+             while distal fibula is proximal to the talus.
+                                                                        Limb lengthening (at/near maturity)
+
+
+
+
+                                                                        Contralateral epiphysiodesis
+                                                                        Limb lengthening
+                                                                        Supramalleolar osteotomy (to
+   Type      Partial absence of the fibula (30-50%)                     correct ankle valgus)
+   IB        Distal portion is unable to support the ankle joint        Corrective foot procedures to
+                                                                        achieve stable, plantigrade foot
+                                                                        Proximal tibial osteotomy (for genu
+                                                                        valgus)
+
+
+
+
+                                                                        Multiple Ilizarov surgeries to
+   Type                                                                 equalize limb lengths, achieve stable
+             Complete absence of fibula                                 ankle, plantigrade foot
+   II
+                                                                        Foot ablation/amputation
+
+
+
+
+Birch Classification
+   based on limb length and foot function
+   directs treatment
+
+--- PDF page 352 ---
+
+Presentation
+  Physical exam
+    classic findings
+
+
+
+
+        short limb
+        skin dimpling over midanterior tibia
+        equinovalgus foot
+     other findings
+        often missing lateral toes
+        genu valgum
+
+Imaging
+  Radiographs
+
+--- PDF page 353 ---
+
+     fibula is either absent or shortened
+     tibial spines are underdeveloped
+     intercondylar notch is shallow
+     ball and socket ankle joint
+         secondary to tarsal coalitions
+
+Treatment
+  Goals
+    treatment determined by the stability and level of foot and ankle function, as well
+    as the degree of limb shortening
+        not based on amount of fibula present
+  Nonoperative
+    observation
+        shoe lift
+        bracing
+  Operative
+    contralateral epiphysiodesis alone
+        indications
+           mild projected LLD (<5cm or <10%)
+
+--- PDF page 354 ---
+
+      stable, plantigrade foot
+limb lengthening procedure alone
+   indications
+      plantigrade, functional foot with a stable ankle
+      LLD < 10%
+   technique
+      involves resection of fibular anlage to avoid future foot problems
+contralateral epiphysiodesis + limb lengthening procedure
+   indications
+      moderate LLD (10-30%)
+Syme amputation (preferred to Boyd amputation)
+   Boyd is more bulbous and only about 1cm longer
+   indications
+      nonfunctional, deformed, unstable foot
+      LLD > 30%
+      unable to cope psychologically with multiple limb lengthening procedures
+      cosmesis
+   technique
+      amputation usually done at ~1 year of age to allow early prosthesis fitting,
+      better psychosocial acceptance
+   results
+      88% satisfaction with amputation vs 55% satisfaction with limb lengthening
+
+
+
+                               Created by:
+
+                               Zaky Ortho

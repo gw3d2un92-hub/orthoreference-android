@@ -1,0 +1,443 @@
+
+--- PDF page 101 ---
+
+                    14- Chondroblastoma
+                              Updated: Apr 10 2024
+
+
+Images
+
+
+
+
+  summary
+    Chondroblastomas are rare, benign but locally destructive tumors of
+    immature cartilage-forming cells (chondroblasts) that arise almost universally
+    in the epiphysis of long bones.
+    Patients typically present between the ages in 3rd decade of life with
+    regional pain and/or a limp.
+    Diagnosis is made with biopsy showingÂ chondroblastsÂ arranged in a
+    "chickenwire" pattern with foci of chondroid matrix and scattered
+    multinucleated osteoclast-type giant cells.
+    Treatment is usually intralesional resection, local adjuvant therapy (i.e.
+    cryoablation), +/- bone graft
+
+  Epidemiology
+    Demographics
+      rare (~1% of osseous neoplasms)
+
+--- PDF page 102 ---
+
+    M:F = 2:1
+    predominantly occur in the immature skeleton
+       80% of patients under 25 years of age
+  Anatomic location
+    almost exclusively arise in the epiphysis of skeletally immature long
+    bones
+       common locations include the proximal humerus, proximal femur, distal
+       femur, and proximal tibia
+       can cross the physis into the metaphysis
+    may also arise from an apophysis; from the patella, from the talus or
+    calcaneous in the feet ("epiphyseal equivalents"), or from flat bones
+
+
+
+
+Etiology
+  Pathophysiology
+    bengin proliferation of immature cartilage cells (chondroblasts) that are
+    locally destructive
+    thought to arise from cartilaginous epiphyseal plate, but histogenesis is
+    controversial
+    chondroblasts produce areas of chondroid matrix, but hyaline cartilage is
+    rarely produced
+    Recurrent chondroblastomas can show cellular atypia, but this is usually
+    not equivalent to malignant transformation
+  Genetics
+    no principally defining mutations
+    mutations in histone H3.3 are described
+    abnormalities on chromosomes 5 and 8 are common
+  Associated conditions
+    pulmonary metastasis
+
+--- PDF page 103 ---
+
+        <1% develop "benign" pulmonary metastasis
+           similar to giant cell tumor in this regard
+           treatment may be observation or surgical resection
+     secondary Aneurysmal Bone Cyst (ABC)
+        up to 1/3 of chondroblastomas have areas of secondary ABC
+
+Presentation
+  Symptoms
+    pain
+        progressive pain at tumor site
+    joint stiffness
+    limp
+  Physical examination
+    local muscle atrophy
+    tenderness over the affected bone
+    decreased range of motion of the affected joint, possibly with an effusion
+
+Imaging
+  Radiographs
+    recommended views
+       AP, lateral, and oblique of involved area
+       chest radiographs
+           evaluate for possible metastatic lesions
+    findings
+       lytic epiphyseal lesion
+           a geographic, well-circumscribed, oval or round lytic lesionÂ of the
+           epiphysis with a thin sclerotic border that sharply demarcates the
+           tumor from normal bone
+
+--- PDF page 106 ---
+
+  lesions may cross the physis into metaphysis
+matrix calcifications
+  internal matrix calcifications that are often only apparent on CT
+  scan (25%-45%)
+
+
+
+
+cortical remodeling
+   cortical expasile remodeling may be present
+soft tissue extension
+   soft tissue extension is rare, and there is usually a thin rim of
+   calcification from the intact periosteum
+
+--- PDF page 107 ---
+
+         joint effusion
+         metaphyseal periosteal reaction
+             periosteal reaction at the metaphyseal region (there is no
+             periosteum over the epiphysis) due to irritation from the tumor
+         aggressive appearance
+             a small subset have a more aggressive appearance due to
+             secondary ABC formation, which can be seen in 15 to 32% of cases
+     differential with radiographs includes other epiphyseal lesions
+CT
+  CT of lesion/involved area
+     indications
+        not required, but can be useful if 3-dimensional anatomy is distorted
+        or complex
+     findings
+        defines bony extent of lesion
+        may show stippled calcifications of the cartilaginous matrix
+  CT chest
+     indications
+        CT chest should be considered if chest radiographs show any signs
+        of metastases
+MRI
+  findings
+
+--- PDF page 108 ---
+
+      extensive edema of the bone marrow and/or soft tissues surrounding
+      the lesion
+
+
+
+
+     intermediate signal intensity on T1
+     variable, heterogenous signal intensity on T2
+     heterogenous enhancement with gadolinium
+     fluid-fluid levels (indicates secondary aneurysmal bone cyst)
+Bone scan
+
+--- PDF page 109 ---
+
+     indications
+        not required
+     findings
+        chondroblastomas demonstrate increased radionuclide uptake,
+        especially in the uninvolved bone adjacent to the tumor
+
+Studies
+  Histology
+     findings
+        polygonal mononuclear chondroblasts
+           sheets of intermediate-sized round to polygonal mononuclear cells
+           (chondroblasts) with well defined borders
+
+--- PDF page 110 ---
+
+large, central nuclei with longitudinal grooves ("coffee bean"
+nuclei) are classic
+
+--- PDF page 111 ---
+
+               a fine network of pericellular "chicken wire" dystrophic
+               calcification is characteristic
+
+
+
+
+               chondroblasts are positive for vimentin, neuron-specific enolase,
+               S100+, and Sox9
+               scarce mitotic figures
+               recurrent lesions may show cellular atypia that shouldn't be
+               confused with malignant transformation
+         multinucleated osteoclast-type giant cells
+           scattered multinucleated osteoclast-type giant cells are almost
+           uniformly present among the chondroblasts
+         amorphous chondroid matrix
+           islands of amorphous chondroid matrix are typical
+               mature hyaline cartilage is uncommon
+
+
+
+Differential
+  Chondroblastoma almost exclusively occurs in the epiphysis and should be
+  high on the differential for a young person with an epiphyseal lesion
+     the differential for chondroblastomas chiefly includes other ephiphyseal or
+     apophyseal lesions
+     diagnosis must be confirmed with a biopsy
+  Differential tables
+
+--- PDF page 112 ---
+
+Chondrogenic Lesions
+
+BENIGN                 Radiographic Presentation            Characteristic Histology          Treatment
+
+                       Most common in patients 20 to
+                       50 years old                         Blue gray, lobulated hyaline
+Enchondroma                                                 cartilage, with scattered         Observation
+                       Well defined, lucent, central        calcifications.
+                       medullary lesions.
+
+                       Most common in patients 10 to        Similar to enchondroma
+                       30 years old                         (bland hyaline cartilage with s
+Periosteal chondroma                                        mall chondroid cells except       Marginal excision
+                       Well-demarcated, shallow             for increased cellularity and m
+                       cortical defect                      ore malignant looking cells.
+
+                       Most common in patients 10 to
+                       30 years old
+
+
+
+
+                                                            Similar to a normal physis
+Solitary                                                    with hyaline cartilage cap        Observation if
+Osteochondroma                                              andÂ well-defined                 asymptomatic
+                                                            perichondrium.
+
+
+
+
+                       Pedunculated lesions on bone
+                       surface with continuity of cortex
+
+                       Most common in patients 10 to        Chicken wire" dystrophic
+                                                                                              Intralesional
+                       30 years old                         calcification with sheets of
+Chondroblastoma                                                                               curettage and
+                                                            polygonal mononuclear
+                       Lytic epiphyseal lesion                                                bone grafting.
+                                                            chondroblasts
+
+                       Age at diagnosis typically ranges    Assortment of chondroid,          Intralesional
+Chondromyxoid          from 10-30 years                     myxoid, and fibrous tissue        curretage and
+fibroma                Lobulated, eccentric lytic lesions   with stellate cells in a          bone grafting (or
+                       with sclerotic borders               pseudolobulated architecture      PMMA)
+
+MALIGNANT
+                       Occurs in older adults (40 to 75
+                       years)                               Bland hyaline cartilage
+                                                            appearance with varying           Wide surgical
+Chondrosarcoma         Lytic lesions with characteristic    amount of cellularity based on    excision
+                       "rings and arcs" or "popcorn         grade
+                       calcification"
+
+                       Occurs in younger patients (20       High-grade biphasic               Wide surgical
+                       to 40 years) than conventional       chondrosarcoma                    excision
+Mesenchymal            chondrosarcoma                       characterized by poorly
+chondrosarcoma                                              differentiated small round blue   May respond to
+                       Moth-eaten or permeative lytic
+                                                            cells and islands of hyaline      chemotherapy
+                       lesion with variable matrix
+                                                            cartilage                         and radiation
+                       calcification
+
+Secondary              Usually found in significantly       Same as conventional              Wide surgical
+chondrosarcoma         younger patients (3rd and 4th        chondrosarcoma                    excision
+                       decades) than primary
+                       conventional chondrosarcoma
+
+--- PDF page 113 ---
+
+                              From osteochondroma: cartilage
+                              cap >2cm on MRI or CT with
+                              intralesional lysis of calcifications
+                              and cortical destruction
+
+                              Occurs in younger patients (20
+                              to 40 years) than conventional          Low-grade malignant
+     Clear cell               chondrosarcomas                         chondrogenic neoplasm                Wide surgical
+     chondrosarcoma                                                   characterized by lobules of          excision
+                              Well-defined osteolytic lesion in       clear cells
+                              the epi-metaphyseal region
+
+     Differential Diagnosis for Epiphyseal Lesion
+                              Key Differentiating Findings
+
+     Chondroblastoma (this    Typically skeletally immature, insidious and progressive pain, may see mineralization of
+     topic)                   cartilaginous matrix; extensive peritumoral edema on MRI
+
+                              Typically skeletally mature (age 20-40) with closed physes; originates from metaphysis but
+     Giant Cell Tumor
+                              can extend into the epiphysis; pathologic fracture common
+
+     Clear Cell               More common in 3rd to 5th decades of life; typically larger on presentation (>4cm); less
+     Chondrosarcoma           peritumor edema on MRI than chondroblastoma; malignant
+
+                              Typically sketally immature; often metaphyseal; signs and symptoms of infection are
+     Brodie abscess
+                              frequently absent; "penumbra" on MRI is characteristic
+
+                              Typically occur in middle-age; periosteal reaction should be absent; cystic on MRI with less
+     Intraosseous Ganglion
+                              peri-lesional edema than chondroblastoma
+
+     Eosinophilic Granuloma   Variable radiographic appearance
+
+     Brown Tumor              Typically age >50; chronic renal disease / hyperparathyroidism
+
+     Aneurysmal Bone Cyst     Typically age <20; multicystic bone lesion with fluid-fluid levels on MRI;
+
+                              Typically 2nd and 3rd decades; rarely epiphyseal; commonly painful; may see matrix
+     Osteoblastoma
+                              mineralization; extensive peritumoral edema on MRI
+
+                              Children and adolescents; typically diaphyseal, rarely epiphyseal; nocturnal pain relieved by
+     Osteoid Osteoma
+                              NSAIDs; nidus on CT; peritumoral edema on MRI
+
+     Other                    Metastatic disease, multiple myeloma, lymphoma
+
+
+
+Treatment
+  Nonoperative
+    observation alone
+       indications
+          rarely indicated as there are no medical therapies for
+          chondroblastoma and chondroblastomas do not heal spontaneously
+  Operative
+    intralesional curettage and bone grafting with local adjuvant
+       indications
+          standard of care for most lesions
+             chondroblastomas do not heal spontaneously
+       techniques
+          local adjuvant therapy
+
+--- PDF page 114 ---
+
+              should be given to prevent local recurrence
+              modalities include
+                  phenol
+                  hydrogen peroxide
+                  argon beam coagulation
+                  cryotherapy
+     radiofrequency ablation
+        indications
+           can be considered as a first-line treatment as there is good success
+           with similar recurrence rate as intralesional curettage
+           MRI hallmarks of success include necrosis beyond tumor margin
+           and resolution of perilesional edema
+     wide excision
+        indications
+           some tumors, such as those in the ribs, may best be treated with en
+           bloc resection
+     endoprosthetic reconstruction or amputation
+        indications
+           reserved for destructive, aggressive recurrences (rare)
+     surgical resection of pulmonary metastases
+        indications
+           solitary or oligometastases
+           those with numerous metastases can be treated with denosumab
+           with good long-term outcomes
+
+Technique
+  Intralesional curettage and bone grafting
+     approach
+        the entire tumor should be excised by intralesional excision through a
+        cortical window
+        it is common to extend local resection with high-speed burr into healthy
+        bone for complete excision
+        the physis should be spared if possible
+     technique
+        bone graft
+             bone graft should be used to fill the cavitary defect after curettage
+             dependent on location, structural osteochondral graft may be
+             needed for weight bearing surfaces
+        local adjuvant treatment
+
+--- PDF page 115 ---
+
+             local adjuvant treatmentÂ should be used to decrease risk of
+             recurrence
+             examples include cryotherapy, phenol, and hydrogen peroxide
+
+Complications
+  Local recurrence
+     incidence
+        local recurrence rate is 10-15% after treatment
+            this includes both surgical and RFA techniques
+            purely epiphyseal lesions recur at a significantly higher rate than
+            epiphyseal-metaphyseal, apophyseal, and metaphysical only
+            lesions
+     etiology
+        recurrence is primarily thought to occur from inadequate resection
+        rather than a completely new lesion in the same area of complete
+        excision
+     treatment
+        surveillance radiographs should be performed for 5 years to monitor
+        for local recurrence
+        repeat surgical intervention is warranted
+  Limb length discrepancy
+     etiology
+        physis may be damaged by the tumor or by treatment
+     treatment
+        consider contralateral epiphysiodesis versus limb lengthening
+        depending on the patient
+  Degenerative joint disease
+     incidence
+        hip replacement and knee replacement often required in affected joint
+        in adult ages
+  Metastatic lung disease
+     incidence
+        occurs in <1% of cases
+     treatment
+        treated withÂ surgical resection
+        usually has indolent course
+
+Prognosis
+  Survival
+
+--- PDF page 116 ---
+
+  generally considered a benign, curable disease if treated surgically or via
+  RFA as it does not spontaneously resolve
+Malignant transformation
+  incidence
+     exceedingly rare, several case reports have been published
+     presents later in life, median age 52 years
+     can metastasize to lungs, bone, soft tissues of the axial and
+     appendicular skeleton, brain
+  histology
+     shares some histological characteristics with chondroblastoma-like
+     osteosarcoma, but there is no osteoid produced
+         permeative growth pattern and significant cellular atypia are
+         characteristic findings
+  treatment
+     wide surgical resection is standard of care
+
+
+
+                              Created by:
+
+                              Zaky Ortho

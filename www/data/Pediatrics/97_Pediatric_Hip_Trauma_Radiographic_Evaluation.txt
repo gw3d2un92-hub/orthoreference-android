@@ -1,0 +1,437 @@
+
+--- PDF page 669 ---
+
+97- Pediatric Hip Trauma Radiographic Evaluation
+                          Updated: Oct 26 2020
+
+
+Normal Anatomy
+Ossification
+
+
+
+
+Osteology & Attachments
+  Anterior view
+
+
+
+
+  Posterior view
+
+
+
+
+  Lateral view
+
+
+
+
+  Superior view
+
+--- PDF page 670 ---
+
+Radiographic Views
+AP view
+  Positioning
+
+
+
+
+     patient
+         supine
+         leg IR 15-20°
+     beam
+         aim between ASIS + symphysis pubis
+  Critique
+
+
+
+
+     no rotation of pelvis
+        superimposition of ischial spine with pelvic brim
+        open obturator foramen
+     no visualization of lesser trochanters
+
+--- PDF page 671 ---
+
+                    too much external rotation of leg leads to increased visualization of lesser
+                    trochanter
+
+
+
+
+                    superimposition of ischial spine with pelvic brim
+
+Lateral view
+  Positioning
+
+METHOD                                 PATIENT                             BEAM
+
+Rolled lateral          supine                         hip         mid-        n/a
+                                                       abducted    femoral
+                                                       45 ° + knee neck
+                                                       flexed 90°
+
+
+
+
+Horizontal ray/cross-   supine                         contralateral femoral   45°
+table                                                  hip flexed    head      cephalad
+                                                       90° +
+                                                       ipsilateral
+                                                       hip IR 15-20
+                                                       °
+
+--- PDF page 672 ---
+
+Modified Dunn   supine                                  hip flexed    2.5 cm    n/a
+                                                        45° +         above
+                                                        abducted      pubic
+                                                        20 °          symphysis
+
+
+
+
+Frog leg        supine                                  hip          2.5 cm    n/a
+                                                        abducted     above
+                                                        45° + knee pubic
+                                                        flexed 30-40 symphysis
+                                                        °
+
+
+
+
+Lowenstein      semi-lateral 45 ° on ipsilateral side   hip flexed    mid-      20-25°
+                                                        90°           femoral   cephalad
+                                                                      neck
+
+
+
+
+False profile   erect                                   hip flexed    femoral   n/a
+                                                        90° pelvis    head
+                                                        ER 65°
+                                                        toward
+                                                        ipsilateral
+                                                        side
+
+
+
+
+      Indications
+         horizontal ray/cross-table
+            useful in trauma patients where positioning is limited by pain
+         modified dunn
+            better demonstrates relationship of femoral head with acetabulum
+            useful for confirming femoroacetabular impingement (alpha angle)
+         frog leg
+
+--- PDF page 673 ---
+
+       better demonstrates shape of femoral head + head/neck transition
+       useful for confirming epiphysiolysis, SCFE, Perthes disease
+   lowenstein
+       useful as alternative to frog leg view, as it is technically easier to obtain
+   false profile
+       provides true lateral projection of femoral head/neck and oblique view of
+       acetabulum
+       demonstrates anterior acetabular coverage of femoral head
+       useful for determining anterior center-edge angle
+Critique
+   horizontal ray/cross-table
+       visualization of greater trochanter
+          increased cephalad angle leads to increased visualization of greater trochanter
+          off femoral neck but will distort/elongate femoral neck
+
+
+
+
+       no obstructing soft tissue artifact via adequate elevation of contralateral leg
+   modified dunn
+       no overhang of greater trochanter over posterior margin
+       visualization of lesser trochanter
+   frog leg/lowenstein
+       symmetrical obturator foramen + iliac wing concavity
+       superimposition of greater trochanter + femoral neck
+   false profile
+       visualization of lesser trochanter
+          too much ER leads to nonvisualization of lesser trochanter
+       demonstration of bullet sign
+
+--- PDF page 674 ---
+
+        = superimposition of ischial tuberosity
+Oblique view
+  Positioning
+                                                             PATIENT                                                        BEAM
+                METHOD
+                             semi-prone
+
+
+
+
+                                                                     contralateral hip elevated 40-
+                Hsieh                                                                                  femoral head                n/a
+                                                                     45°
+
+
+
+
+                Lillenfeld   lateral decubitus on ipsilateral side   pelvis tilted anteriorly 15°      greater trochanter
+
+
+
+
+                                                                                                                                   n/a
+
+
+
+
+                             semi-prone                              c ontralateral hip elevated 38°   2 cm above greater
+                                                                                                       trochanter
+
+
+
+
+                                                                                                                                   12°
+                Teufel
+                                                                                                                                   cephalad
+
+
+
+
+  Indications
+     hsieh = posterior hip dislocation
+
+--- PDF page 675 ---
+
+      lillenfeld = posterolateral pelvis
+      teufel = fovea capitis
+   Critique
+
+
+
+
+Normal Radiographic Findings
+                                                                        NORMAL
+                              VIEW   MEASUREMENT TECHNIQUE                                   SIGNIFICANCE
+                                                                        FINDINGS
+  Leg-length discrepancy AP          line along inferior ischial        0 cm
+                                     tuberosity + line along superior
+                                     aspect of lesser trochanter
+
+
+
+
+  Neck-shaft angle      AP           angle between femoral neck +       125-140 °   coxa vara < 120 °; coxa valga >
+                                     femoral shaft                                  140 °
+
+--- PDF page 676 ---
+
+Lateral center-edge      AP   angle between vertical line           25-40 °      assesses superolateral coverage:
+angle/angle of wiberg         through femoral head + line                        dysplasia < 20 °; overcoverage >
+                              along lateral acetabulum                           40 °
+
+
+
+
+Femoral head extrusion AP     % of femoral head not covered         < 25%        dysplasia > 25%
+index                         by acetabulum
+
+
+
+
+Acetabular depth         AP   relationship of ilioischial line with lateral      coxa profunda = acetabular floor
+                              acetabular floor vs. femoral head                  touches/medial to ilioischial line;
+                                                                                 protrusion acetabuli = femoral
+                                                                                 head touches/medial to ilioischial
+                                                                                 line
+
+
+
+
+Acetabular               AP   angle between line through            0-10 °       hip instability > 10°; pincer-type
+inclination/acetabular        inferior sourcil parallel to inter-                FAI < 0 °
+roof angle of tonnis          teardrop line + line from inferior
+                              to lateral sourcil
+
+
+
+
+Acetabular version       AP   crossover/figure-of-8 sign =          5-25 °       anteverted = no crossover;
+                              relationship of anterior +            anteverted   retroverted = crossover, also
+                              posterior rim before reaching                      deficient posterior wall (femoral
+                              lateral sourcil                                    head lateral to posterior
+                                                                                 acetabulum) + prominent ischial
+                                                                                 spine, increased by increased
+                                                                                 pelvic tilt/rotation
+
+--- PDF page 677 ---
+
+Hip center position      AP             distance from medial femoral     < 10 mm     lateralized > 10 mm
+                                        head to ilioischial line
+
+
+
+
+Joint space width        AP            minimum distance between          4 mm        OA < 4 mm
+                         weightbearing femoral head + acetabulum
+
+
+
+
+Head-neck offset         AP vs. lateral relationship of anterior +       symmetric   decreased = anterior concavity >
+                                        posterior femoral head-neck      radius of   posterior; increased = anterior
+                                        junction                         curvature   convexity
+
+
+
+
+Head-neck offset ratio   lateral        distance between line parallel to > 0.15     cam lesion < 0.15
+                                        femoral neck through anterior
+                                        femoral neck + anterior femoral
+                                        head divided by diameter of
+                                        femoral head
+
+
+
+
+Alpha angle              lateral        angle between line from femoral < 42 °       Cam lesion > 50-55°
+                                        head to anterolateral head-neck
+                                        junction (where radius of femoral
+                                        head becomes larger than neck)
+                                        + line through femoral head/neck
+
+
+
+
+Head sphericity          AP + lateral   displacement of femoral head     < 2 mm      aspherical > 2 mm
+                                        from reference circle
+
+--- PDF page 678 ---
+
+  Anterior center-edge    false profile   angle between vertical line   > 20°   assesses anterior coverage; can
+  angle/angle of lequesne                 through femoral head + line           have crossover sign but no
+                                          along femoral head/anterior           posterior wall deficiency
+                                          acetabulum
+
+
+
+
+Radiographic Clinical Pearls
+Pediatric Hip Dislocation
+  Classification
+     anterior
+         pubic/superior
+
+
+
+
+                 = extended + ER
+                 obturator/inferior
+
+
+
+
+        = flexed + abducted + ER
+     posterior = flexed + adducted + IR
+     direct inferior/infracotyloid = luxatio erecta femoris
+   Recommended views
+          AP
+
+                 most can be diagnosed on AP pelvis films
+
+          lateral
+
+                 used to differentiate between anterior vs. posterior dislocation
+                 scrutinize femoral neck to rule out fracture prior to attempting closed reduction
+          post reduction films
+
+--- PDF page 679 ---
+
+        necessary to inspect for joint incongruity or nonconcentric reduction
+
+
+
+
+  Findings
+     loss of congruence of femoral head with acetabulum
+
+
+
+
+  Treatment criteria
+     nonoperative treatment acceptable in most cases
+     open r eduction if
+       nonconcentric reduction
+       intra-articular fragment
+        unstable acetabular rim fracture
+
+        irreducible by closed means
+
+
+
+Pediatric Proximal Femur Fractures
+  Classification = Delbet
+
+--- PDF page 680 ---
+
+                                               Delbet Classification
+
+
+
+
+  Type
+          Description Incidence AVN Nonunion                           Images
+
+          Transphyseal (subclassify   <10%     38-100%
+Type as without [IA] or with [IB]
+     dislocation of epiphysis
+I    from acetabulum)
+
+
+
+
+          Transcervical               40-50%    28%      15%
+Type
+II
+
+--- PDF page 681 ---
+
+        Cervicotrochanteric (or   30-35%   18%   15-20%
+Type basicervical)
+III
+
+--- PDF page 682 ---
+
+        Intertrochanteric             10-20%              5%   5%
+Type
+IV
+
+
+
+
+Recommended views
+   AP
+   cross-table lateral
+Findings
+   break/offset of bony trabeculae near Ward triangle
+
+
+
+
+     indicates nondisplaced or impacted fracture
+Treatment criteria
+   nonoperative treatment acceptable if nondisplaced t ype IA, II, III, IV AND < 4 years old
+   CRPP if displaced t ype IA, II, III or > 4 years old
+
+   ORIF if type IB
+
+   hip screw if displaced type IV or > 4 years old
+
+--- PDF page 683 ---
+
+Created by:
+
+Zaky Ortho

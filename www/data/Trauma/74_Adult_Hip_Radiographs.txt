@@ -1,0 +1,276 @@
+
+--- PDF page 522 ---
+
+                          74- Adult Hip Radiographs
+                                 Updated: Feb 15 2023
+
+
+NORMAL ANATOMY
+Osteology & Attachments
+  Anterior view
+
+
+
+
+  Posterior view
+
+
+
+
+  Lateral view
+
+
+
+
+  Superior view
+
+
+
+
+RADIOGRAPHIC VIEWS
+AP view
+  Positioning
+
+--- PDF page 523 ---
+
+     patient
+         supine
+         leg IR 15-20°
+     beam
+         aim between ASIS + symphysis pubis
+  Critique
+
+
+
+
+     no rotation of pelvis
+        superimposition of ischial spine with pelvic brim
+        open obturator foramen
+     no visualization of lesser trochanters
+        too much external rotation of leg leads to increased visualization of lesser trochanter
+
+
+
+
+        superimposition of ischial spine with pelvic brim
+
+Lateral view
+  Positioning
+                                     PATIENT                              BEAM
+   METHOD
+
+--- PDF page 524 ---
+
+Rolled lateral          supine                                  hip abducted 45 ° + knee flexed 90°          mid-femoral neck     n/a
+
+
+
+
+Horizontal ray/cross-   supine                                  contralateral hip flexed 90° + ipsilateral   femoral head         45° cephalad
+table                                                           hip IR 15-20 °
+
+
+
+
+Modified Dunn           supine                                  hip flexed 45° + abducted 20 °               2.5 cm above pubic   n/a
+                                                                                                             symphysis
+
+
+
+
+Frog leg                supine                                  hip abducted 45° + knee flexed 30-40 °       2.5 cm above pubic   n/a
+                                                                                                             symphysis
+
+
+
+
+Lowenstein              semi-lateral 45 ° on ipsilateral side   hip flexed 90°                               mid-femoral neck     20-25°
+                                                                                                                                  cephalad
+
+--- PDF page 525 ---
+
+False profile   erect                             hip flexed 90° pelvis ER 65° toward   femoral head   n/a
+                                                  ipsilateral side
+
+
+
+
+Indications
+   horizontal ray/cross-table
+       useful in trauma patients where positioning is limited by pain
+   modified dunn
+       better demonstrates relationship of femoral head with acetabulum
+       useful for confirming femoroacetabular impingement (alpha angle)
+   frog leg
+       better demonstrates shape of femoral head + head/neck transition
+       useful for confirming epiphysiolysis, SCFE, Perthes disease
+   lowenstein
+       useful as alternative to frog leg view, as it is technically easier to obtain
+   false profile
+       provides true lateral projection of femoral head/neck and oblique view of acetabulum
+       demonstrates anterior acetabular coverage of femoral head
+       useful for determining anterior center-edge angle
+Critique
+   horizontal ray/cross-table
+       visualization of greater trochanter
+          increased cephalad angle leads to increased visualization of greater trochanter off femoral neck but will
+          distort/elongate femoral neck
+
+
+
+
+          no obstructing soft tissue artifact via adequate elevation of contralateral leg
+      modified dunn
+          no overhang of greater trochanter over posterior margin
+          visualization of lesser trochanter
+      frog leg/lowenstein
+          symmetrical obturator foramen + iliac wing concavity
+          superimposition of greater trochanter + femoral neck
+      false profile
+          visualization of lesser trochanter
+             too much ER leads to nonvisualization of lesser trochanter
+          demonstration of bullet sign
+
+--- PDF page 526 ---
+
+        = superimposition of ischial tuberosity
+Oblique view
+  Positioning
+                                                                           PATIENT                                                        BEAM
+                              METHOD
+                                           semi-prone
+
+
+
+
+                                                                                   contralateral hip elevated 40-
+                              Hsieh                                                                                  femoral head                n/a
+                                                                                   45°
+
+
+
+
+                              Lillenfeld   lateral decubitus on ipsilateral side   pelvis tilted anteriorly 15°      greater trochanter
+
+
+
+
+                                                                                                                                                 n/a
+
+
+
+
+                                           semi-prone                              c ontralateral hip elevated 38°   2 cm above greater
+                                                                                                                     trochanter
+
+
+
+
+                                                                                                                                                 12°
+                              Teufel
+                                                                                                                                                 cephalad
+
+
+
+
+  Indications
+     hsieh = posterior hip dislocation
+     lillenfeld = posterolateral pelvis
+     teufel = fovea capitis
+  Critique
+
+--- PDF page 527 ---
+
+NORMAL FINDINGS
+                                                                                                        NORMAL
+                                VIEW                 MEASUREMENT TECHNIQUE                                                                 SIGNIFICANCE
+                                                                                                        FINDINGS
+  Leg-length discrepancy      AP       line along inferior ischial tuberosity + line along superior   0 cm
+                                       aspect of lesser trochanter
+
+
+
+
+  Neck-shaft angle            AP       angle between femoral neck + femoral shaft                     125-140 °    coxa vara < 120 °; coxa valga > 140 °
+
+
+
+
+  Lateral center-edge         AP       angle between vertical line through femoral head + line        25-40 °      assesses superolateral coverage: dysplasia < 20 °; overcoverage
+  angle/angle of wiberg                along lateral acetabulum                                                    > 40 °
+
+
+
+
+  Femoral head extrusion index AP      % of femoral head not covered by acetabulum                    < 25%        dysplasia > 25%
+
+--- PDF page 528 ---
+
+Acetabular depth              AP        relationship of ilioischial line with acetabular floor vs.    lateral      coxa profunda = acetabular floor touches/medial to ilioischial line;
+                                        femoral head                                                               protrusion acetabuli = femoral head touches/medial to ilioischial
+                                                                                                                   line
+
+
+
+
+Acetabular                    AP        angle between line through inferior sourcil parallel to inter- 0-10 °      hip instability > 10°; pincer-type FAI < 0 °
+inclination/acetabular roof             teardrop line + line from inferior to lateral sourcil
+angle of tonnis
+
+
+
+
+Acetabular version            AP        crossover/figure-of-8 sign = relationship of anterior +       5-25 °       anteverted = no crossover; retroverted = crossover, also deficient
+                                        posterior rim before reaching lateral sourcil                 anteverted   posterior wall (femoral head lateral to posterior acetabulum) +
+                                                                                                                   prominent ischial spine, increased by increased pelvic tilt/rotation
+
+
+
+
+Hip center position           AP        distance from medial femoral head to ilioischial line         < 10 mm      lateralized > 10 mm
+
+
+
+
+Joint space width             AP weight minimum distance between femoral head + acetabulum            4 mm         OA < 4 mm
+                              bearing
+
+
+
+
+Head-neck offset              AP vs.    relationship of anterior + posterior femoral head-neck        symmetric    decreased = anterior concavity > posterior; increased = anterior
+                              lateral   junction                                                      radius of    convexity
+                                                                                                      curvature
+
+
+
+
+Head-neck offset ratio        lateral   distance between line parallel to femoral neck through        > 0.15       cam lesion < 0.15
+                                        anterior femoral neck + anterior femoral head divided by
+                                        diameter of femoral head
+
+--- PDF page 529 ---
+
+Alpha angle               lateral   angle between line from femoral head to anterolateral     < 42 °   Cam lesion > 50-55°
+                                    head-neck junction (where radius of femoral head
+                                    becomes larger than neck) + line through femoral
+                                    head/neck
+
+
+
+
+Head sphericity           AP +      displacement of femoral head from reference circle        < 2 mm   aspherical > 2 mm
+                          lateral
+
+
+
+
+Anterior center-edge      false     angle between vertical line through femoral head + line   > 20°    assesses anterior coverage; can have crossover sign but no
+angle/angle of lequesne   profile   along femoral head/anterior acetabulum                             posterior wall deficiency
+
+
+
+
+                                                                                                       Created by:
+
+                                                                                                       Zaky Ortho
